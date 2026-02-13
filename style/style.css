@@ -13,6 +13,7 @@
 }
 body{
     background:var(--body-color);
+    /*cursor:none;*/
 }
 html,body {
       position: relative;
@@ -181,11 +182,18 @@ span{
     border-top-right-radius:15px ;
     border-bottom-left-radius: 15px;
     background:#D7FB00;
-
+    color:#000;
 }
 .primary-btn > span{
     color:#000;
-    position:relative;
+    
+}
+.primary-btn:hover{
+    background: transparent;
+    border:1px solid #ABC800;
+}
+.primary-btn:hover span{
+    color:#fff;
 }
 /*.primary-btn{
     --c1: #202020;
