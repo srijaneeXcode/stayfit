@@ -1,0 +1,48 @@
+body{
+    overflow-x: hidden;
+}
+header{
+    position:absolute;
+    top:0;
+    left:0;
+    right:0;
+}
+.banner-sec{
+    background:url("../image/aboutbanner.png");
+    background-position: center;
+    background-size:cover;
+    background-repeat:no-repeat;
+    display:flex;
+    align-items:center;
+}
+.banner-content{
+    position:relative;
+    z-index:2;
+    /*padding: 120px 0;*/
+    text-align:center;
+}
+.banner-content > .title1{
+    font-size:84px;
+    font-weight:bold;
+    font-family:var(--rajdhani-txt);
+    color:var(--white-txt);
+    margin-bottom:30px;
+}
+.banner-content > .sub-txt{
+    font-size:30px;
+    font-weight:500;
+}
+@media screen and (max-width:1200px){
+
+.offcanvas.offcanvas-end {
+    z-index:9999;
+}
+}
+@media screen and (max-width:475px){
+    .banner-content > .title1{
+        font-size:55px;
+    }
+    .banner-content > .sub-txt{
+        font-size:29px;
+    }
+}

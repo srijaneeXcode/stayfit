@@ -1,0 +1,62 @@
+.preview-sec{
+    padding:120px 0;
+    
+}
+.preview-heading{
+    max-width:750px;
+    margin: 0 auto;
+}
+.preview-heading > .rajdhani-txt{
+    text-align:center;
+}
+.preview-heading > .center-txt{
+    text-align:center;
+    color:#D7FB00;
+}
+.preview-heading > .title2{
+    max-width:750px;
+    font-size:44px;
+    text-align:center;
+}
+.preview-card{
+    max-width:300px;
+    background:#465103;
+    border-radius:30px;
+    margin: 0 auto;
+}
+.card-content{
+    padding:100px 20px;
+}
+.card-content > .client-name{
+    font-size:18px;
+    font-weight:bold;
+    color:#FFFFFF;
+    margin-bottom:18px;
+    text-align: center;
+}
+.ratings{
+    margin-bottom:18px;
+    text-align: center;
+}
+.cardsub-text{
+    font-size:16px;
+    font-weight:400;
+    color:#FFFFFF;
+    text-align: center;
+}
+.preview-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 20px 50px rgba(215, 251, 0, 0.25);
+}
+ 
+@media screen and (max-width:1024px){
+    .card-content{
+    padding:56px 20px;
+    margin-bottom:30px;
+}
+}
+@media screen and (max-width:425px){
+    .preview-heading > .title2{
+        font-size:31px;
+    }
+}

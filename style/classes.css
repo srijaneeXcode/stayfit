@@ -1,0 +1,51 @@
+.classes-sec{
+    padding:100px 0;
+}
+.fitness-txt{
+    max-width:750px;
+    margin: 0 auto;
+}
+.fitness-txt > .rajdhani-txt{
+    text-align:center;
+}
+.fitness-txt > .subtxt{
+    text-align:center;
+    color:#D7FB00;
+}
+.fitness-txt > .title2{
+    text-align:center;
+    margin-bottom:30px;
+}
+.explore-btn{
+    text-align:center;
+}
+
+/* Remove flush effect spacing */
+.accordion-flush .accordion-item {
+    border: 1px solid #ccc;   /* Grey border */
+    border-radius: 30px;      /* Rounded corners */
+    margin-bottom: 50px;      /* Space between accordion items */
+    overflow: hidden;         /* Keeps border-radius proper */
+}
+
+/* Accordion button styling */
+.accordion-button {
+    border-radius: 10px !important;
+    font-weight: 600;
+    padding:37px 50px;
+    color:#FFFFFF;
+    font-size:30px;
+    font-weight:bold;
+    background-color:#171E2E ;
+}
+
+/* Remove bootstrap default shadow */
+.accordion-button:focus {
+    box-shadow: none;
+}
+
+/* When accordion is open */
+.accordion-button:not(.collapsed) {
+    background-color: #D7FB00;
+    color: #000;
+}

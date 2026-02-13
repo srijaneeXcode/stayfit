@@ -1,0 +1,134 @@
+.commonques-sec{
+    padding:120px 0;
+}
+.faq-sec{
+    max-width:650px;
+}
+.accordion-button:not(.collapsed) {
+    font-size:24px;
+    font-weight:bold;
+    color: #000;
+    /*background-color:#D7FB00 ;*/
+}
+.accordion-item,.accordion-item,.accordion-item,.accordion-item{
+     margin-bottom: 20px;
+}
+.accordion-button{
+    padding:37px 50px;
+}
+/* Full width accordion on all devices */
+.faq-sec .accordion {
+    width: 100%;
+}
+
+/* Separate each accordion item */
+.faq-sec .accordion-item {
+    border: 1px solid #d3d3d3;   /* Grey border */
+    border-radius: 12px;
+    margin-bottom: 16px;
+    overflow: hidden;
+}
+
+/* Accordion button styling */
+.faq-sec .accordion-button {
+    width: 100%;
+    font-weight: 600;
+    padding: 18px 20px;
+    /*background-color: #D7FB00;*/
+}
+
+/* Remove Bootstrap focus & shadow */
+.faq-sec .accordion-button:focus {
+    box-shadow: none;
+}
+
+/* Active accordion */
+.faq-sec .accordion-button:not(.collapsed) {
+    background-color: #D7FB00;
+    color: #000;
+}
+
+/* Accordion body spacing */
+.faq-sec .accordion-body {
+    padding: 18px 20px;
+    line-height: 1.6;
+}
+
+/* Mobile optimization */
+@media (max-width: 991px) {
+    .commonques-sec .col-lg-6 {
+        width: 100%;
+    }
+}
+
+.mainfaq-image{
+    position:relative;
+    max-width:32.292vw;
+    margin-left:auto;
+}
+.mainfaq-image > img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+.subfaq-image{
+    position: absolute;
+    max-width: 21.875vw;
+    padding:15px;
+    bottom: -2.516vw;
+    left: -6.25vw;
+    background:var(--body-color) ;
+}
+
+.subfaq-image > img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+@media screen and (max-width:1200px){
+    .subfaq-image {
+    position: absolute;
+    width: 288px;
+    padding: 15px;
+    }
+}
+@media screen and (max-width:1025px){
+    .mainfaq-image{
+        margin: 0 auto;
+    }
+}
+@media screen and (max-width:768px){
+   /* .subfaq-image {
+        position: absolute;
+        width: 295px;
+        top: 519px;
+        left: 22px;
+    }*/
+    .mainfaq-image{
+        margin: 0 auto;
+    }
+}
+@media screen and (max-width:576px){
+   /* .subfaq-image {
+        position: absolute;
+        width: 280px;
+        top: 443px;
+        left: 7px;
+    }*/
+}
+@media screen and (max-width:425px){
+       /* .subfaq-image {
+        position: absolute;
+        width: 193px;
+        top: 323px;
+        left: 7px;
+    }*/
+}
+@media screen and (max-width:375px){
+   /* .subfaq-image {
+        position: absolute;
+        width: 150px;
+        top: 235px;
+        left: 4px;
+    }*/
+}

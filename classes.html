@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classes page</title>
+
+    <!--Bootstrap CSS-->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <!--Custom CSS-->
+    <link rel="stylesheet" href="./style/style.css" />
+    <link rel="stylesheet" href="./style/lifestyle.css" />
+    <link rel="stylesheet" href="./style/footer.css" />
+
+    <!--Swiper CDN-->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+</head>
+<body>
+    <!--Header Section-->
+    <header>
+      <nav class="navbar navbar-expand-xxl">
+        <div class="container">
+          <a class="navbar-brand" href="#">
+            <img src="./image/navlogo.png" alt="nav-logo" />
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="offcanvas offcanvas-end" id="navbarSupportedContent">
+            <div class="offcanvas-header">
+              <h5 class="offcanvas-title" id="offcanvasLabel">Stayfit</h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close"
+              ></button>
+            </div>
+            <ul class="navbar nav-underline me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link" aria-current="page" href="./index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./about.html">About Us</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./service.html">Services</a>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  href="./classes.html"
+                  
+                >
+                  Classes
+                </a>
+                
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  
+                >
+                  Trainers
+                </a>
+                
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="./blog.html"
+                  
+                >
+                  Blog
+                </a>
+                
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./contactus.html">Contact</a>
+              </li>
+            </ul>
+            <div class="nav-icons">
+              <a class="search-icon" href="">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M17 17L21 21"
+                    stroke="white"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M19 11C19 6.58172 15.4183 3 11 3C6.58172 3 3 6.58172 3 11C3 15.4183 6.58172 19 11 19C15.4183 19 19 15.4183 19 11Z"
+                    stroke="white"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+              <a class="menu-icon" href="">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M4 5H16"
+                    stroke="white"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M4 12H20"
+                    stroke="white"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M4 19H12"
+                    stroke="white"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+              <a class="cart-icon" href="">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M2.5 8.5H21.5L20.3356 15.4864C19.9365 17.8809 19.737 19.0781 18.8977 19.7891C18.0585 20.5 16.8448 20.5 14.4172 20.5H9.58276C7.15525 20.5 5.94149 20.5 5.10226 19.7891C4.26302 19.0781 4.06348 17.8809 3.6644 15.4864L2.5 8.5Z"
+                    stroke="white"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M12 12.5V16.5"
+                    stroke="white"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M16 12.5V16.5"
+                    stroke="white"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M8 12.5V16.5"
+                    stroke="white"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M22.5 8.5H1.5"
+                    stroke="white"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M18 8.5L15 3.5"
+                    stroke="white"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M6 8.5L9 3.5"
+                    stroke="white"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+            </div>
+            <div
+              class="join-btn d-flex justify-content-center align-items-center"
+            >
+              <a class="plus-icon" href="">
+                <img src="./image/plus.png" alt="plus" />
+              </a>
+              <a class="class-btn" href="">JOIN CLASS NOW </a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!--Header Section ends here-->
+    <!--Banner Section-->
+    <section class="banner-sec">
+      <div class="container">
+        <div class="banner-content">
+          <h1 class="title1">OUR <span> CLASSES</span></h1>
+          <p class="sub-txt">Home- <span> Classes</span></p>
+        </div>
+      </div>
+    </section>
+    <div class="contineous-slider">
+      <div class="container-fluid">
+        <div class="swiper partner-swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--Banner Section ends here-->
+    <!--classes Section-->
+    <section class="classes-sec">
+        <div class="container">
+            <div class="lifestyle-heading">
+                <h2 class="title2">
+                CLASSES THAT FIT YOUR <span> LIFESTYLE</span>
+              </h2>
+              <p class="desc">
+                Choose from a range of classes tailored to your
+                schedule and fitness goals.
+              </p>
+            </div>
+            <div class="row justify-content-around align-items-center mb-5 gy-4">
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                    <div class="yoga-box">
+                        <div class="yoga-image">
+                            <img src="./image/yoga.png" alt=""/>
+                            <div class="yoga-content">
+                                <p class="yoga-heading text-white">
+                                    Yoga & Pilates
+                                </p>
+                                <p class="sub-txt text-white">
+                                    Before starting a new fitness regimen, it's
+                                    advisable to consult with healthcare.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                    <div class="yoga-box">
+                        <div class="yoga-image">
+                            <img src="./image/class2.png" alt=""/>
+                            <div class="yoga-content">
+                                <p class="yoga-heading text-white">
+                                    Yoga & Pilates
+                                </p>
+                                <p class="sub-txt text-white">
+                                    Before starting a new fitness regimen, it's
+                                    advisable to consult with healthcare.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                    <div class="yoga-box">
+                        <div class="yoga-image">
+                            <img src="./image/class3.png" alt=""/>
+                            <div class="yoga-content">
+                                <p class="yoga-heading text-white">
+                                    Yoga & Pilates
+                                </p>
+                                <p class="sub-txt text-white">
+                                    Before starting a new fitness regimen, it's
+                                    advisable to consult with healthcare.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                    <div class="yoga-box">
+                        <div class="yoga-image">
+                            <img src="./image/class4.png" alt=""/>
+                            <div class="yoga-content">
+                                <p class="yoga-heading text-white">
+                                    Yoga & Pilates
+                                </p>
+                                <p class="sub-txt text-white">
+                                    Before starting a new fitness regimen, it's
+                                    advisable to consult with healthcare.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                    <div class="yoga-box">
+                        <div class="yoga-image">
+                            <img src="./image/class5.png" alt=""/>
+                            <div class="yoga-content">
+                                <p class="yoga-heading text-white">
+                                    Yoga & Pilates
+                                </p>
+                                <p class="sub-txt text-white">
+                                    Before starting a new fitness regimen, it's
+                                    advisable to consult with healthcare.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                    <div class="yoga-box">
+                        <div class="yoga-image">
+                            <img src="./image/class6.png" alt=""/>
+                            <div class="yoga-content">
+                                <p class="yoga-heading text-white">
+                                    Yoga & Pilates
+                                </p>
+                                <p class="sub-txt text-white">
+                                    Before starting a new fitness regimen, it's
+                                    advisable to consult with healthcare.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                    <div class="yoga-box">
+                        <div class="yoga-image">
+                            <img src="./image/class7.png" alt=""/>
+                            <div class="yoga-content">
+                                <p class="yoga-heading text-white">
+                                    Yoga & Pilates
+                                </p>
+                                <p class="sub-txt text-white">
+                                    Before starting a new fitness regimen, it's
+                                    advisable to consult with healthcare.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                    <div class="yoga-box">
+                        <div class="yoga-image">
+                            <img src="./image/class8.png" alt=""/>
+                            <div class="yoga-content">
+                                <p class="yoga-heading text-white">
+                                    Yoga & Pilates
+                                </p>
+                                <p class="sub-txt text-white">
+                                    Before starting a new fitness regimen, it's
+                                    advisable to consult with healthcare.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                    <div class="yoga-box">
+                        <div class="yoga-image">
+                            <img src="./image/class9.png" alt=""/>
+                            <div class="yoga-content">
+                                <p class="yoga-heading text-white">
+                                    Yoga & Pilates
+                                </p>
+                                <p class="sub-txt text-white">
+                                    Before starting a new fitness regimen, it's
+                                    advisable to consult with healthcare.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--Classes Box Section ends here-->
+    <!--Footer Section-->
+    <footer class="footer py-5">
+  <div class="container">
+    <div class="row gy-4">
+
+      
+      <div class="col-lg-4 col-md-6">
+        <div class="footer-navigation">
+          <div class="footer-brand mb-4">
+            <img src="./image/navlogo.png" alt="Stayfit Logo" />
+          </div>
+
+          <p class="footer-desc text-white mb-4">
+            Push harder, go further. Your fitness journey starts today!
+          </p>
+
+          <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email" />
+            <button type="submit" class="arrow">
+              
+              ➜
+            </button>
+          </form>
+        </div>
+      </div>
+
+      
+      <div class="col-lg-2 col-md-6">
+        <div class="contact-navigation">
+          <h6 class="footer-heading text-white mb-3">Contact Us</h6>
+
+          <ul class="nav flex-column gap-3">
+            <li>
+              <a href="#" class="contact-link">
+               +91 123 456 789
+              </a>
+            </li>
+            <li>
+              <a href="#" class="contact-link">
+                 stayfit@gmail.com
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      
+      <div class="col-lg-3 col-md-6">
+        <div class="timing-navigation">
+          <h6 class="footer-heading text-white mb-3">Our Gym Timing</h6>
+          <p class="text-white mb-2">Mon – Fri : 08:00 AM – 10:00 PM</p>
+          <p class="text-white">Sat – Sun : 08:00 AM – 09:00 PM</p>
+        </div>
+      </div>
+
+      
+      <div class="col-lg-3 col-md-6">
+        <div class="location-navigation">
+          <h6 class="footer-heading text-white mb-3">Our Location</h6>
+
+          <p class="location text-white mb-3">
+           123 STAYFIT STREET, TOKYO, JAPAN
+          </p>
+
+          <h6 class="footer-heading text-white mb-3">Follow Us</h6>
+
+          <div class="social-links d-flex gap-3">
+            <a href="#" class="social-icon"></a>
+            <a href="#" class="social-icon"></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+    </footer>
+    <!--Bootstrap JS-->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <!--AOS JS-->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!--Swiper JS CDN-->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="./JS/script.js"></script>
+</body>
+</html>

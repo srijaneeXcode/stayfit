@@ -1,0 +1,33 @@
+.membership-sec{
+    background:url("../image/memberbg.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height:100vh;
+    /*position:relative;*/
+}
+.membership-content{
+    margin-left:  auto;
+    /*position:absolute;
+    top:135px;
+    left:1034px;*/
+}
+@media screen and (max-width:768px){
+    .membership-content{
+        margin: 0 auto;
+    }
+}
+/*@media screen and (max-width:1200px){
+    .membership-content {
+    position: absolute;
+    top: 132px;
+    left: 789px;
+}
+}
+@media screen and (max-width:992px){
+    .membership-content {
+        position: absolute;
+        top: 127px;
+        left: 697px;
+    }
+}*/

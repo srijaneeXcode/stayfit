@@ -1,0 +1,22 @@
+.fitgoal-sec{
+    padding:60px 0;
+}
+.fit-content{
+    max-width:700px;
+}
+.fit-content > .title2{
+    margin-bottom:20px;
+}
+.fitness-goalimage{
+    max-width:40.469vw;
+}
+.fitness-goalimage > img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+@media screen and (max-width:992px){
+    .fitness-goalimage{
+        max-width:none;
+    }
+}

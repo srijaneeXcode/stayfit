@@ -1,0 +1,1940 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us Page</title>
+
+    <!--Bootstrap CSS-->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <!--Custom CSS-->
+    <link rel="stylesheet" href="./style/about.css" />
+    <link rel="stylesheet" href="./style/style.css" />
+    <link rel="stylesheet" href="./style/method.css" />
+    <link rel="stylesheet" href="./style/fit.css" />
+    <link rel="stylesheet" href="./style/maintain.css" />
+    <link rel="stylesheet" href="./style/built.css"/>
+    <link rel="stylesheet" href="./style/trainers.css"/>
+    <link rel="stylesheet" href="./style/why.css"/>
+    <link rel="stylesheet" href="./style/preview.css"/>
+    <link rel="stylesheet" href="./style/faq.css"/>
+    <link rel="stylesheet" href="./style/membership.css"/>
+    <link rel="stylesheet" href="./style/footer.css" />
+
+    <!--Swiper CDN-->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+    <!--AOS CSS-->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  </head>
+  <body>
+    <!--Header Section-->
+    <header>
+      <nav class="navbar navbar-expand-xxl">
+        <div class="container">
+          <a class="navbar-brand" href="#">
+            <img src="./image/navlogo.png" alt="nav-logo" />
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="offcanvas offcanvas-end" id="navbarSupportedContent">
+            <div class="offcanvas-header">
+              <h5 class="offcanvas-title" id="offcanvasLabel">Stayfit</h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close"
+              ></button>
+            </div>
+            <ul class="navbar  nav-underline me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link" aria-current="page" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="about.html">About Us</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="service.html">Services</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="./classes.html"
+                  
+                >
+                  Classes
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Action</a></li>
+                  <li><a class="dropdown-item" href="#">Another action</a></li>
+                  <li><hr class="dropdown-divider" /></li>
+                  <li>
+                    <a class="dropdown-item" href="#">Something else here</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Trainers
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Action</a></li>
+                  <li><a class="dropdown-item" href="#">Another action</a></li>
+                  <li><hr class="dropdown-divider" /></li>
+                  <li>
+                    <a class="dropdown-item" href="#">Something else here</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="./blog.html"
+                  
+                >
+                  Blog
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Action</a></li>
+                  <li><a class="dropdown-item" href="#">Another action</a></li>
+                  <li><hr class="dropdown-divider" /></li>
+                  <li>
+                    <a class="dropdown-item" href="#">Something else here</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link">Contact</a>
+              </li>
+            </ul>
+            <div class="nav-icons">
+              <a class="search-icon" href="">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M17 17L21 21"
+                    stroke="white"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M19 11C19 6.58172 15.4183 3 11 3C6.58172 3 3 6.58172 3 11C3 15.4183 6.58172 19 11 19C15.4183 19 19 15.4183 19 11Z"
+                    stroke="white"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+              <a class="menu-icon" href="">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M4 5H16"
+                    stroke="white"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M4 12H20"
+                    stroke="white"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M4 19H12"
+                    stroke="white"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+              <a class="cart-icon" href="">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M2.5 8.5H21.5L20.3356 15.4864C19.9365 17.8809 19.737 19.0781 18.8977 19.7891C18.0585 20.5 16.8448 20.5 14.4172 20.5H9.58276C7.15525 20.5 5.94149 20.5 5.10226 19.7891C4.26302 19.0781 4.06348 17.8809 3.6644 15.4864L2.5 8.5Z"
+                    stroke="white"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M12 12.5V16.5"
+                    stroke="white"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M16 12.5V16.5"
+                    stroke="white"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M8 12.5V16.5"
+                    stroke="white"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M22.5 8.5H1.5"
+                    stroke="white"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M18 8.5L15 3.5"
+                    stroke="white"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M6 8.5L9 3.5"
+                    stroke="white"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+            </div>
+            <div
+              class="join-btn d-flex justify-content-center align-items-center"
+            >
+              <a class="plus-icon" href="">
+                <img src="./image/plus.png" alt="plus" />
+              </a>
+              <a class="class-btn" href="">JOIN CLASS NOW </a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!--Header Section ends here-->
+    <!--banner Section-->
+    <section class="banner-sec">
+      <div class="container">
+        <div class="banner-content">
+          <h1 class="title1">ABOUT <span> US</span></h1>
+          <p class="sub-txt">Home- <span> About Us</span></p>
+        </div>
+      </div>
+    </section>
+    <div class="contineous-slider">
+      <div class="container-fluid">
+        <div class="swiper partner-swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="parnter-img d-flex justify-content-center align-items-center"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z"
+                    fill="black"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="live text-black">Live Classes</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--About Us Section-->
+    <section class="about-sec">
+      <div class="container">
+        <div class="row">
+          <div class="col-xl-6">
+            <div class="image-sec">
+              <img class="main-image" src="./image/aboutus.png" alt="" />
+
+              <div class="sub-image"></div>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="about-content">
+              <div class="about-desc">
+                <p class="rajdhani-txt">ABOUT US</p>
+                <span>About Us</span>
+                <h2 class="title2">
+                  EMPOWERING YOU TO ACHIEVE <span>YOUR FITNESS </span>GOALS
+                </h2>
+                <p class="sub-txt">
+                  We believe fitness is more than just a workout—it's a
+                  lifestyle. With top-of-the- facilities, certified trainers,
+                  and a supportive community, we're here to inspire and guide
+                  you every step of the way.
+                </p>
+              </div>
+              <div
+                class="options d-flex justify-content-center align-items-center"
+              >
+                <div class="personal-trainer">
+                  <a class="arrow" href="">
+                    <svg
+                      width="46"
+                      height="46"
+                      viewBox="0 0 46 46"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M17.25 12.7465C17.25 12.7465 30.5484 11.7063 32.4212 13.5789C34.2938 15.4516 33.2534 28.75 33.2534 28.75M31.625 14.375L12.4583 33.5417"
+                        stroke="white"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                    <span>Personal Trainer</span>
+                  </a>
+                  <p class="sub-txt">
+                    Achieve your fitness goals with the guidance of our
+                    certified trainers.
+                  </p>
+                </div>
+                <div class="personal-trainer">
+                  <a class="arrow" href="">
+                    <svg
+                      width="46"
+                      height="46"
+                      viewBox="0 0 46 46"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M17.25 12.7465C17.25 12.7465 30.5484 11.7063 32.4212 13.5789C34.2938 15.4516 33.2534 28.75 33.2534 28.75M31.625 14.375L12.4583 33.5417"
+                        stroke="white"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                    <span>Cardio Programs</span>
+                  </a>
+                  <p class="sub-txt">
+                    From steady-state runs to interval sprints, our treadmill
+                    programs.
+                  </p>
+                </div>
+              </div>
+              <div
+                class="options d-flex justify-content-center align-items-center"
+              >
+                <div class="personal-trainer">
+                  <a class="arrow" href="">
+                    <svg
+                      width="46"
+                      height="46"
+                      viewBox="0 0 46 46"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M17.25 12.7465C17.25 12.7465 30.5484 11.7063 32.4212 13.5789C34.2938 15.4516 33.2534 28.75 33.2534 28.75M31.625 14.375L12.4583 33.5417"
+                        stroke="white"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                    <span>Quality Equipment</span>
+                  </a>
+                  <p class="sub-txt">
+                    Our gym is equipped with the latest cardio & strength
+                    machines. 
+                  </p>
+                </div>
+                <div class="personal-trainer">
+                  <a class="arrow" href="">
+                    <svg
+                      width="46"
+                      height="46"
+                      viewBox="0 0 46 46"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M17.25 12.7465C17.25 12.7465 30.5484 11.7063 32.4212 13.5789C34.2938 15.4516 33.2534 28.75 33.2534 28.75M31.625 14.375L12.4583 33.5417"
+                        stroke="white"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                    <span>Healthy Nutritions</span>
+                  </a>
+                  <p class="sub-txt">
+                    Fuel your fitness journey with cust omized meal plans for
+                    you.
+                  </p>
+                </div>
+              </div>
+              <div class="about-btn">
+                <a class="primary-btn" href="">More About Us</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--About Section ends here-->
+    <!--Method Section-->
+    <section class="method-sec">
+      <div class="container">
+        <div class="row justify-content-center align-items-center">
+          <div class="col-xl-4">
+            <div class="method-content">
+              <p class="rajdhani-txt">METHOD</p>
+              <span>Our Approch</span>
+              <h2 class="title2">
+                OUR COMMITMENT TO <span> EXCILLENCE </span>
+              </h2>
+              <p class="sub-txt">
+                Top-quality training in a supportive environment for your
+                fitness goals.
+              </p>
+              <div class="contact-btn">
+                <a class="primary-btn" href="">Contact Us</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div data-aos="flip-left">
+              <div class="method-image">
+              <img src="./image/method.png" alt="" />
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div data-aos="zoom-in-up">
+              <div
+              class="vision-box d-flex justify-content-center align-items-center"
+            >
+              <div class="vision-content">
+                <svg
+                  width="50"
+                  height="50"
+                  viewBox="0 0 50 50"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <rect
+                    width="50"
+                    height="50"
+                    rx="25"
+                    fill="white"
+                    fill-opacity="0.7"
+                  />
+                  <path
+                    d="M28.1312 15.5C27.1462 15.1756 26.0936 15 25 15C19.4771 15 15 19.4771 15 25C15 30.5228 19.4771 35 25 35C30.5228 35 35 30.5228 35 25C35 23.9548 34.8396 22.947 34.5422 22"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M30 25C30 27.7614 27.7614 30 25 30C22.2386 30 20 27.7614 20 25C20 22.2386 22.2386 20 25 20"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M32.5 17.5L25 25M32.5 17.5V15M32.5 17.5H35"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
+                </svg>
+                <span>Our vision</span>
+                <p class="sub-txt">
+                  Our vision is to a exceptional fitness experiences motivate
+                  individuals.
+                </p>
+              </div>
+              </div>
+            </div>
+            <div data-aos="zoom-in-up">
+              <div
+              class="vision-box d-flex justify-content-center align-items-center"
+            >
+              <div class="vision-content">
+                <svg
+                  width="50"
+                  height="50"
+                  viewBox="0 0 50 50"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <rect
+                    width="50"
+                    height="50"
+                    rx="25"
+                    fill="white"
+                    fill-opacity="0.7"
+                  />
+                  <path
+                    d="M15 21C15 21 19.4771 16 25 16C30.5228 16 35 21 35 21"
+                    stroke="black"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M34.544 26.045C34.848 26.4713 35 26.6845 35 27C35 27.3155 34.848 27.5287 34.544 27.955C33.1779 29.8706 29.6892 34 25 34C20.3108 34 16.8221 29.8706 15.456 27.955C15.152 27.5287 15 27.3155 15 27C15 26.6845 15.152 26.4713 15.456 26.045C16.8221 24.1294 20.3108 20 25 20C29.6892 20 33.1779 24.1294 34.544 26.045Z"
+                    stroke="black"
+                    stroke-width="1.5"
+                  />
+                  <path
+                    d="M28 27C28 25.3431 26.6569 24 25 24C23.3431 24 22 25.3431 22 27C22 28.6569 23.3431 30 25 30C26.6569 30 28 28.6569 28 27Z"
+                    stroke="black"
+                    stroke-width="1.5"
+                  />
+                </svg>
+                <span>Our Mission</span>
+                <p class="sub-txt">
+                  Our mission is to a exceptional fitness experiences motivate
+                  individuals.
+                </p>
+              </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Method Section ends here-->
+    <!--Fitness Goal Section-->
+    <section class="fitgoal-sec">
+      <div class="container">
+        <div class="row flex-wrap-reverse align-items-center">
+          <div class="col-xl-6">
+            <div class="fit-content">
+              <p class="rajdhani-txt">FITNESS GOAL</p>
+              <span>Fitness Goal</span>
+              <h2 class="title2">
+                WHY WE'RE YOUR TOP FITNESS <span> CHOICE </span>
+              </h2>
+              <div class="art">
+                <svg
+                  width="50"
+                  height="50"
+                  viewBox="0 0 50 50"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <rect
+                    x="0.5"
+                    y="0.5"
+                    width="49"
+                    height="49"
+                    rx="24.5"
+                    stroke="white"
+                    stroke-opacity="0.5"
+                  />
+                  <path
+                    d="M20.7344 26.7323C20.7344 26.7323 21.6398 25.5102 22.2344 25.2319C24.0292 24.3915 24.3943 24.0263 25.2344 22.2309C25.5127 21.6362 26.7344 20.7305 26.7344 20.7305M23.2344 29.2331C23.2344 29.2331 24.4561 28.3273 24.7344 27.7326C25.5745 25.9373 25.9396 25.5721 27.7344 24.7317C28.3289 24.4533 29.2344 23.2312 29.2344 23.2312"
+                    stroke="white"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M27.431 15.8921C27.9379 15.3835 28.761 15.3822 29.2695 15.8892L34.0813 20.6873C34.5898 21.1943 34.5911 22.0177 34.0842 22.5264L32.5556 24.0603C32.0487 24.5689 31.2256 24.5702 30.7171 24.0632L25.9053 19.2651C25.3969 18.7581 25.3956 17.9347 25.9024 17.426L27.431 15.8921Z"
+                    stroke="white"
+                    stroke-width="1.5"
+                  />
+                  <path
+                    d="M17.4138 25.9023C17.9207 25.3937 18.7438 25.3924 19.2522 25.8994L24.0641 30.6975C24.5725 31.2046 24.5738 32.0279 24.067 32.5366L22.5384 34.0705C22.0315 34.5792 21.2084 34.5805 20.6999 34.0734L15.8881 29.2753C15.3796 28.7683 15.3783 27.9449 15.8852 27.4363L17.4138 25.9023Z"
+                    stroke="white"
+                    stroke-width="1.5"
+                  />
+                  <path
+                    d="M30.9377 16.4525C32.8201 13.9854 36.14 16.8401 33.5431 19.0287M16.3781 30.9773C13.9985 32.9687 16.9978 36.1586 19.0674 33.4657"
+                    stroke="white"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <span>State of the atr equipment</span>
+                <p class="sub-txt">
+                  Experience cutting-edge fitness equipment designed to elevate
+                  your health and fitness journey.
+                </p>
+              </div>
+              <div class="art">
+                <svg
+                  width="50"
+                  height="50"
+                  viewBox="0 0 50 50"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <rect
+                    x="0.5"
+                    y="0.5"
+                    width="49"
+                    height="49"
+                    rx="24.5"
+                    stroke="white"
+                    stroke-opacity="0.5"
+                  />
+                  <path
+                    d="M27.5 20.5C27.5 17.7386 25.2614 15.5 22.5 15.5C19.7386 15.5 17.5 17.7386 17.5 20.5C17.5 23.2614 19.7386 25.5 22.5 25.5C25.2614 25.5 27.5 23.2614 27.5 20.5Z"
+                    stroke="white"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M15.5 32.5C15.5 28.634 18.634 25.5 22.5 25.5C23.5736 25.5 24.5907 25.7417 25.5 26.1736"
+                    stroke="white"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M31 33C31.9293 33 32.7402 32.493 33.171 31.7404M31 33C30.0707 33 29.2598 32.493 28.829 31.7404M31 33V34.5M33.171 31.7404L34.5 32.4998M33.171 31.7404C33.3804 31.3749 33.5 30.9514 33.5 30.5C33.5 30.0485 33.3803 29.6249 33.1709 29.2593M28.829 31.7404L27.5 32.4998M28.829 31.7404C28.6196 31.3749 28.5 30.9514 28.5 30.5C28.5 30.0485 28.6197 29.6249 28.8291 29.2593M31 28C31.9292 28 32.74 28.5069 33.1709 29.2593M31 28C30.0708 28 29.26 28.5069 28.8291 29.2593M31 28V26.5M33.1709 29.2593L34.5 28.4998M28.8291 29.2593L27.5 28.4998"
+                    stroke="white"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <span>Flexible membership options</span>
+                <p class="sub-txt">
+                  Choose from a variety of flexible membership plans tailored to
+                  fit your schedule and fitness goals.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div data-aos="fade-left">
+              <div class="fitness-goalimage">
+              <img src="./image/goal.png" alt="" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Fitness Goal Section ends here-->
+    <!--Maintain section-->
+    <section class="maintain-sec">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-xl-7">
+            <div
+              class="maintain-card d-flex justify-content-around align-items-center"
+            >
+              <div data-aos="zoom-in-down">
+                <div class="first-card">
+                <img src="./image/maintain1.png" alt="" />
+                </div>
+              </div>
+              <div data-aos="zoom-in-down">
+                <div class="second-card">
+                <img src="./image/maintain2.png" alt="" />
+                </div>
+              </div>
+              <div data-aos="zoom-in-down">
+                <div class="third-card">
+                <img src="./image/maintain3.png" alt="" />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-5">
+            <div class="maintain-content">
+              <p class="rajdhani-txt">MAINTAIN</p>
+              <span>Health and Wellness</span>
+              <h2 class="title2">
+                MAINTAIN & IMPROVE YOUR <span> HEALTH DAILY </span>
+              </h2>
+              <div class="started-btn">
+                <a class="primary-btn" href="">Get Startd</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Maintain Section ends here-->
+    <!--Built Section-->
+    <section class="built-sec">
+      <div class="container">
+        <div class="built-content">
+          <p class="rajdhani-txt">BUILT TO INSPIRE</p>
+          <p class="built-txt">Built To Inspire</p>
+          <h2 class="title2">FUELING YOUR FITNESS <span> JOURNEY </span></h2>
+        </div>
+        <div class="row align-items-center">
+          <div class="col-xl-3">
+            <div class="progress-card">
+              <a class="built-icon" href="">
+              <svg
+                width="40"
+                height="40"
+                viewBox="0 0 40 40"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M3.36339 33.8419C5.24445 36.5327 13.4326 38.6452 17.2997 33.6076C21.4825 35.6082 28.3817 34.9881 33.9987 31.8557C34.7799 31.4202 35.5189 30.8704 35.9714 30.0989C36.993 28.3572 37.0172 25.9407 35.1534 22.3752C32.0459 14.6179 26.4569 7.80863 24.2004 5.07028C23.737 4.64783 20.7814 4.04788 18.9789 3.47139C18.1827 3.22469 16.7002 3.06114 14.9271 5.39778C14.0865 6.50556 10.2678 9.22624 15.113 11.0558C15.8636 11.2468 16.4154 11.5991 19.8399 10.9735C20.2859 10.8961 21.3994 10.9735 22.184 12.3508L23.8229 14.6944C23.9754 14.9126 24.0744 15.1636 24.1047 15.4281C24.3919 17.9262 24.3825 21.0539 25.7754 22.6377C23.624 21.0821 18.002 19.2344 13.766 24.4919M3.33667 21.5667C5.35034 19.6517 11.1868 16.6266 17.3634 20.8694"
+                  stroke="#D7FB00"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              </a>
+              <p class="progress-heading text-white">Progress Tracking</p>
+              <p class="sub-txt">
+                Stay motivated with assessments, performance analytics &
+                milestone tracking to celebrate every.
+              </p>
+            </div>
+            <div class="workout-card">
+              <svg
+                width="40"
+                height="40"
+                viewBox="0 0 40 40"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M15.1538 26.6665C14.6382 27.803 13.4502 28.3098 12.3981 28.8602L6.32103 32.0387C3.88075 33.315 5.09915 36.6665 7.71642 36.6665C13.5367 36.6665 18.1393 33.8438 23.4007 31.6665C24.725 31.1183 25.3668 31.2357 26.6667 31.8185"
+                  stroke="#D7FB00"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M15 31.8185C16.2999 31.2357 16.9417 31.1183 18.266 31.6665C23.5273 33.8438 28.13 36.6665 33.9503 36.6665C36.5675 36.6665 37.7858 33.315 35.3457 32.0387L29.2685 28.8602C28.2165 28.3098 27.0285 27.803 26.5128 26.6665"
+                  stroke="#D7FB00"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M16.6667 6.66683C16.6667 8.50778 18.1591 10.0002 20.0001 10.0002C21.8411 10.0002 23.3334 8.50778 23.3334 6.66683C23.3334 4.82588 21.8411 3.3335 20.0001 3.3335C18.1591 3.3335 16.6667 4.82588 16.6667 6.66683Z"
+                  stroke="#D7FB00"
+                  stroke-width="2.5"
+                />
+                <path
+                  d="M20 13.3335C14.4771 13.3335 10 17.8107 10 23.3335C15.5228 23.3335 20 18.8563 20 13.3335Z"
+                  stroke="#D7FB00"
+                  stroke-width="2.5"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M20 13.3335C25.5228 13.3335 30 17.8107 30 23.3335C24.4772 23.3335 20 18.8563 20 13.3335Z"
+                  stroke="#D7FB00"
+                  stroke-width="2.5"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <p class="progress-heading text-white">Workout Stats</p>
+              <p class="sub-txt">
+                Stay motivated with assessments, performance analytics &
+                milestone tracking to celebrate every.
+              </p>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div data-aos="zoom-out-up">
+              <div class="built-image">
+              <img src="./image/built.png" alt="" />
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-3">
+            <div class="fitness-card">
+              <svg
+                width="40"
+                height="40"
+                viewBox="0 0 40 40"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M26.6667 9.16675C26.6667 10.5475 25.5474 11.6667 24.1667 11.6667C22.7861 11.6667 21.6667 10.5475 21.6667 9.16675C21.6667 7.78603 22.7861 6.66675 24.1667 6.66675C25.5474 6.66675 26.6667 7.78603 26.6667 9.16675Z"
+                  stroke="#D7FB00"
+                  stroke-width="1.5"
+                />
+                <path
+                  d="M23.9337 25L25.5065 24.09C27.2977 23.0538 28.1932 22.5357 28.3142 21.7973C28.3332 21.682 28.338 21.5652 28.3288 21.449C28.2703 20.7048 27.4207 20.1315 25.7215 18.9845L17.8765 13.6893C14.7953 11.6096 14.0864 7.81857 16.2516 5"
+                  stroke="#D7FB00"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M17.8766 13.6893C13.7099 17.856 11.6667 29.3873 11.6667 35.0005M17.8766 13.6893C14.7954 11.6096 14.0865 7.81857 16.2517 5M17.8766 13.6893L22.2876 16.6667M22.2876 16.6667L25.7216 18.9845C27.4208 20.1315 28.2704 20.7048 28.3289 21.449C28.3381 21.5652 28.3333 21.682 28.3143 21.7973C28.1933 22.5357 27.2978 23.0538 25.5066 24.09L23.9338 25M22.2876 16.6667C20.9496 18.3985 20.0274 20.0345 19.3378 21.4903C18.6061 23.0348 18.2402 23.8072 18.3076 24.6887M25.0004 35.0005C23.3781 33.1078 21.7096 30.5 20.0838 28.0963C18.9444 26.4123 18.3749 25.5703 18.3076 24.6887M18.3076 24.6887L13.3334 23.3333"
+                  stroke="#D7FB00"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <p class="progress-heading text-white">Fitness Journey</p>
+              <p class="sub-txt">
+                Stay motivated with assessments, performance analytics &
+                milestone tracking to celebrate every.
+              </p>
+            </div>
+            <div class="daily-card">
+              <svg
+                width="40"
+                height="40"
+                viewBox="0 0 40 40"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M25.8333 3.3335V8.3335M10.8333 3.3335V8.3335M18.3333 3.3335V8.3335"
+                  stroke="#D7FB00"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M31.6667 22.5002V17.5002C31.6667 12.0004 31.6667 9.25058 29.9582 7.54203C28.2495 5.8335 25.4997 5.8335 20 5.8335H16.6667C11.1669 5.8335 8.41708 5.8335 6.70855 7.54205C5 9.25058 5 12.0004 5 17.5002V25.0002C5 30.4998 5 33.2497 6.70855 34.9583C8.41708 36.6668 11.1669 36.6668 16.6667 36.6668H20"
+                  stroke="#D7FB00"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M11.6667 25.0002H18.3334M11.6667 18.3335H25.0001"
+                  stroke="#D7FB00"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M23.3333 33.3332C23.3333 33.3332 24.9999 33.3332 26.6666 36.6665C26.6666 36.6665 30.2941 28.3332 34.9999 26.6665"
+                  stroke="#D7FB00"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+
+              <p class="progress-heading text-white">Daily Progress</p>
+              <p class="sub-txt">
+                Stay motivated with assessments, performance analytics &
+                milestone tracking to celebrate every.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Built Section ends here-->
+    <!--Trainers Section-->
+    <section class="traines-sec">
+      <div class="container-lg">
+        <div class="trainers-content mb-5">
+          <p class="rajdhani-txt">Trainers</p>
+                <p class="subtxt">Our Trainers</p>
+                <h2 class="title2">
+                  YOUR FITNESS JOURNEY STARTS WITH YOUR <span> EXPERTS TRAINERS</span>
+                </h2>
+        </div>
+        <div class="row justify-content-around align-items-center">
+          <div class="col-2">
+            <div class="trainers-image">
+              <img src="./image/trainers1.png" alt=""/>
+              <p class="trainer-name">John Carter</p>
+            </div>
+          </div>
+          <div class="col-2">
+            <div class="trainers-image">
+              <img src="./image/trainer2.png" alt=""/>
+              <p class="trainer-name">John Carter</p>
+            </div>
+          </div>
+          <div class="col-2">
+            <div class="trainers-image">
+              <img src="./image/trainer3.png" alt=""/>
+              <p class="trainer-name">John Carter</p>
+            </div>
+          </div>
+          <div class="col-2">
+            <div class="trainers-image">
+              <img src="./image/trainer4.png" alt=""/>
+              <p class="trainer-name">John Carter</p>
+            </div>
+          </div>
+          <div class="col-2">
+            <div class="trainers-image">
+              <img src="./image/trainer5.png" alt=""/>
+              <p class="trainer-name">John Carter</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Trainers Section ends here-->
+    <!--Why Us Section-->
+    <section class="why-us">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-xl-6">
+            <div class="whyus-heading">
+            <p class="rajdhani-txt">WHY US</p>
+            <span>Why Choose Us</span>
+            <h2 class="title2">
+            ELEVATE FITNESS WITH THE <span> BEST WAY </span> POSSIBLE
+            </h2>
+            <p class="sub-txt">
+            We offer a fitness journey that's tailored to your goals, supported by
+            professional trainers and a welcoming community. Whether it's weight
+            loss, strength building, or overall wellness, our proven methods.
+            </p>
+
+            </div>
+            <div class="why-options d-flex justify-content-center align-items-center mb-3">
+              
+              <div class="option-1">
+                
+                <p class="option-heading text-white">
+                  Personalized Fitness Plans
+                </p>
+                <p  class="subtxt text-white">We tailor every workout to fit your unique goals and fitness level ensuring
+                  that you make the most progress.
+                </p>
+                
+              </div>
+              
+            </div>
+            <div class="why-options d-flex justify-content-center align-items-center mb-3">
+              
+              <div class="option-1">
+                
+                <p class="option-heading text-white">
+                  Personalized Fitness Plans
+                </p>
+                <p  class="subtxt text-white">We tailor every workout to fit your unique goals and fitness level ensuring
+                  that you make the most progress.
+                </p>
+                
+              </div>
+              
+            </div>
+            <div class="why-options d-flex justify-content-center align-items-center mb-3">
+              
+              <div class="option-1">
+                
+                <p class="option-heading text-white">
+                  Personalized Fitness Plans
+                </p>
+                <p  class="subtxt text-white">We tailor every workout to fit your unique goals and fitness level ensuring
+                  that you make the most progress.
+                </p>
+                
+              </div>
+              
+            </div>
+            
+          </div>
+          <div class="col-xl-6">
+            <div class="row">
+              <div class="col-6">
+                <div class="first-image">
+                  <img src="./image/why1.png" alt=""/>
+                </div>
+                <div class="second-image">
+                  <img src="./image/why2.png" alt=""/>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="third-image">
+                  <img src="./image/why3.png" alt=""/>
+                </div>
+                <div class="fourth-image">
+                  <img src="./image/why4.png" alt=""/>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </section>
+    <!--Why Us Section ends here-->
+    <!--Preview Section Starts here-->
+    <Section class="preview-sec">
+      <div class="container">
+        <div class="preview-heading mb-5">
+          <p class="rajdhani-txt">PREVIEWS</p>
+                <p class="center-txt">Client Testimonials</span>
+                <h2 class="title2">
+                  INSPIRING JOURNEYS: <span>CLIENTTESTIMONIALS </span>
+                </h2>
+        </div>
+        <div class="row justify-content-between align-items-center">
+          <div class="col-lg-3 col-md-6 col-sm-12">
+
+            <div class="preview-card">
+              <div class="card-content">
+                <div class="client-name">Cameron Williamson</div>
+                <div class="ratings">
+                  <a class="ratings-icon" href="">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M11.7276 1.44418L13.4874 4.99288C13.7274 5.48687 14.3673 5.9607 14.9073 6.05143L18.0969 6.58575C20.1367 6.92853 20.6167 8.4206 19.1468 9.8925L16.6671 12.3927C16.2471 12.8161 16.0172 13.6327 16.1471 14.2175L16.8571 17.3125C17.417 19.7623 16.1271 20.71 13.9774 19.4296L10.9877 17.6452C10.4478 17.3226 9.55789 17.3226 9.00789 17.6452L6.01827 19.4296C3.8785 20.71 2.57865 19.7522 3.13859 17.3125L3.84851 14.2175C3.97849 13.6327 3.74852 12.8161 3.32856 12.3927L0.848839 9.8925C-0.611 8.4206 -0.14105 6.92853 1.89872 6.58575L5.08837 6.05143C5.61831 5.9607 6.25824 5.48687 6.49821 4.99288L8.25799 1.44418C9.21789 -0.481392 10.7777 -0.481392 11.7276 1.44418Z" fill="#FFDD00"/>
+                    </svg>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M11.7276 1.44418L13.4874 4.99288C13.7274 5.48687 14.3673 5.9607 14.9073 6.05143L18.0969 6.58575C20.1367 6.92853 20.6167 8.4206 19.1468 9.8925L16.6671 12.3927C16.2471 12.8161 16.0172 13.6327 16.1471 14.2175L16.8571 17.3125C17.417 19.7623 16.1271 20.71 13.9774 19.4296L10.9877 17.6452C10.4478 17.3226 9.55789 17.3226 9.00789 17.6452L6.01827 19.4296C3.8785 20.71 2.57865 19.7522 3.13859 17.3125L3.84851 14.2175C3.97849 13.6327 3.74852 12.8161 3.32856 12.3927L0.848839 9.8925C-0.611 8.4206 -0.14105 6.92853 1.89872 6.58575L5.08837 6.05143C5.61831 5.9607 6.25824 5.48687 6.49821 4.99288L8.25799 1.44418C9.21789 -0.481392 10.7777 -0.481392 11.7276 1.44418Z" fill="#FFDD00"/>
+                    </svg>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M11.7276 1.44418L13.4874 4.99288C13.7274 5.48687 14.3673 5.9607 14.9073 6.05143L18.0969 6.58575C20.1367 6.92853 20.6167 8.4206 19.1468 9.8925L16.6671 12.3927C16.2471 12.8161 16.0172 13.6327 16.1471 14.2175L16.8571 17.3125C17.417 19.7623 16.1271 20.71 13.9774 19.4296L10.9877 17.6452C10.4478 17.3226 9.55789 17.3226 9.00789 17.6452L6.01827 19.4296C3.8785 20.71 2.57865 19.7522 3.13859 17.3125L3.84851 14.2175C3.97849 13.6327 3.74852 12.8161 3.32856 12.3927L0.848839 9.8925C-0.611 8.4206 -0.14105 6.92853 1.89872 6.58575L5.08837 6.05143C5.61831 5.9607 6.25824 5.48687 6.49821 4.99288L8.25799 1.44418C9.21789 -0.481392 10.7777 -0.481392 11.7276 1.44418Z" fill="#FFDD00"/>
+                    </svg>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M11.7276 1.44418L13.4874 4.99288C13.7274 5.48687 14.3673 5.9607 14.9073 6.05143L18.0969 6.58575C20.1367 6.92853 20.6167 8.4206 19.1468 9.8925L16.6671 12.3927C16.2471 12.8161 16.0172 13.6327 16.1471 14.2175L16.8571 17.3125C17.417 19.7623 16.1271 20.71 13.9774 19.4296L10.9877 17.6452C10.4478 17.3226 9.55789 17.3226 9.00789 17.6452L6.01827 19.4296C3.8785 20.71 2.57865 19.7522 3.13859 17.3125L3.84851 14.2175C3.97849 13.6327 3.74852 12.8161 3.32856 12.3927L0.848839 9.8925C-0.611 8.4206 -0.14105 6.92853 1.89872 6.58575L5.08837 6.05143C5.61831 5.9607 6.25824 5.48687 6.49821 4.99288L8.25799 1.44418C9.21789 -0.481392 10.7777 -0.481392 11.7276 1.44418Z" fill="#FFDD00"/>
+                    </svg>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M11.7276 1.44418L13.4874 4.99288C13.7274 5.48687 14.3673 5.9607 14.9073 6.05143L18.0969 6.58575C20.1367 6.92853 20.6167 8.4206 19.1468 9.8925L16.6671 12.3927C16.2471 12.8161 16.0172 13.6327 16.1471 14.2175L16.8571 17.3125C17.417 19.7623 16.1271 20.71 13.9774 19.4296L10.9877 17.6452C10.4478 17.3226 9.55789 17.3226 9.00789 17.6452L6.01827 19.4296C3.8785 20.71 2.57865 19.7522 3.13859 17.3125L3.84851 14.2175C3.97849 13.6327 3.74852 12.8161 3.32856 12.3927L0.848839 9.8925C-0.611 8.4206 -0.14105 6.92853 1.89872 6.58575L5.08837 6.05143C5.61831 5.9607 6.25824 5.48687 6.49821 4.99288L8.25799 1.44418C9.21789 -0.481392 10.7777 -0.481392 11.7276 1.44418Z" fill="#FFDD00"/>
+                    </svg>
+                  </a>
+                </div>
+                <p class="cardsub-text">
+                  “The fitness commucommunity is amaamazing . I have seen real improvement is my strength and overall fitness.”
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 col-sm-12">
+
+            <div class="preview-card">
+              <div class="card-content">
+                <div class="client-name">Cameron Williamson</div>
+                <div class="ratings">
+                  <a class="ratings-icon" href="">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M11.7276 1.44418L13.4874 4.99288C13.7274 5.48687 14.3673 5.9607 14.9073 6.05143L18.0969 6.58575C20.1367 6.92853 20.6167 8.4206 19.1468 9.8925L16.6671 12.3927C16.2471 12.8161 16.0172 13.6327 16.1471 14.2175L16.8571 17.3125C17.417 19.7623 16.1271 20.71 13.9774 19.4296L10.9877 17.6452C10.4478 17.3226 9.55789 17.3226 9.00789 17.6452L6.01827 19.4296C3.8785 20.71 2.57865 19.7522 3.13859 17.3125L3.84851 14.2175C3.97849 13.6327 3.74852 12.8161 3.32856 12.3927L0.848839 9.8925C-0.611 8.4206 -0.14105 6.92853 1.89872 6.58575L5.08837 6.05143C5.61831 5.9607 6.25824 5.48687 6.49821 4.99288L8.25799 1.44418C9.21789 -0.481392 10.7777 -0.481392 11.7276 1.44418Z" fill="#FFDD00"/>
+                    </svg>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M11.7276 1.44418L13.4874 4.99288C13.7274 5.48687 14.3673 5.9607 14.9073 6.05143L18.0969 6.58575C20.1367 6.92853 20.6167 8.4206 19.1468 9.8925L16.6671 12.3927C16.2471 12.8161 16.0172 13.6327 16.1471 14.2175L16.8571 17.3125C17.417 19.7623 16.1271 20.71 13.9774 19.4296L10.9877 17.6452C10.4478 17.3226 9.55789 17.3226 9.00789 17.6452L6.01827 19.4296C3.8785 20.71 2.57865 19.7522 3.13859 17.3125L3.84851 14.2175C3.97849 13.6327 3.74852 12.8161 3.32856 12.3927L0.848839 9.8925C-0.611 8.4206 -0.14105 6.92853 1.89872 6.58575L5.08837 6.05143C5.61831 5.9607 6.25824 5.48687 6.49821 4.99288L8.25799 1.44418C9.21789 -0.481392 10.7777 -0.481392 11.7276 1.44418Z" fill="#FFDD00"/>
+                    </svg>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M11.7276 1.44418L13.4874 4.99288C13.7274 5.48687 14.3673 5.9607 14.9073 6.05143L18.0969 6.58575C20.1367 6.92853 20.6167 8.4206 19.1468 9.8925L16.6671 12.3927C16.2471 12.8161 16.0172 13.6327 16.1471 14.2175L16.8571 17.3125C17.417 19.7623 16.1271 20.71 13.9774 19.4296L10.9877 17.6452C10.4478 17.3226 9.55789 17.3226 9.00789 17.6452L6.01827 19.4296C3.8785 20.71 2.57865 19.7522 3.13859 17.3125L3.84851 14.2175C3.97849 13.6327 3.74852 12.8161 3.32856 12.3927L0.848839 9.8925C-0.611 8.4206 -0.14105 6.92853 1.89872 6.58575L5.08837 6.05143C5.61831 5.9607 6.25824 5.48687 6.49821 4.99288L8.25799 1.44418C9.21789 -0.481392 10.7777 -0.481392 11.7276 1.44418Z" fill="#FFDD00"/>
+                    </svg>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M11.7276 1.44418L13.4874 4.99288C13.7274 5.48687 14.3673 5.9607 14.9073 6.05143L18.0969 6.58575C20.1367 6.92853 20.6167 8.4206 19.1468 9.8925L16.6671 12.3927C16.2471 12.8161 16.0172 13.6327 16.1471 14.2175L16.8571 17.3125C17.417 19.7623 16.1271 20.71 13.9774 19.4296L10.9877 17.6452C10.4478 17.3226 9.55789 17.3226 9.00789 17.6452L6.01827 19.4296C3.8785 20.71 2.57865 19.7522 3.13859 17.3125L3.84851 14.2175C3.97849 13.6327 3.74852 12.8161 3.32856 12.3927L0.848839 9.8925C-0.611 8.4206 -0.14105 6.92853 1.89872 6.58575L5.08837 6.05143C5.61831 5.9607 6.25824 5.48687 6.49821 4.99288L8.25799 1.44418C9.21789 -0.481392 10.7777 -0.481392 11.7276 1.44418Z" fill="#FFDD00"/>
+                    </svg>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M11.7276 1.44418L13.4874 4.99288C13.7274 5.48687 14.3673 5.9607 14.9073 6.05143L18.0969 6.58575C20.1367 6.92853 20.6167 8.4206 19.1468 9.8925L16.6671 12.3927C16.2471 12.8161 16.0172 13.6327 16.1471 14.2175L16.8571 17.3125C17.417 19.7623 16.1271 20.71 13.9774 19.4296L10.9877 17.6452C10.4478 17.3226 9.55789 17.3226 9.00789 17.6452L6.01827 19.4296C3.8785 20.71 2.57865 19.7522 3.13859 17.3125L3.84851 14.2175C3.97849 13.6327 3.74852 12.8161 3.32856 12.3927L0.848839 9.8925C-0.611 8.4206 -0.14105 6.92853 1.89872 6.58575L5.08837 6.05143C5.61831 5.9607 6.25824 5.48687 6.49821 4.99288L8.25799 1.44418C9.21789 -0.481392 10.7777 -0.481392 11.7276 1.44418Z" fill="#FFDD00"/>
+                    </svg>
+                  </a>
+                </div>
+                <p class="cardsub-text">
+                  “The fitness commucommunity is amaamazing . I have seen real improvement is my strength and overall fitness.”
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 col-sm-12">
+
+            <div class="preview-card">
+              <div class="card-content">
+                <div class="client-name">Cameron Williamson</div>
+                <div class="ratings">
+                  <a class="ratings-icon" href="">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M11.7276 1.44418L13.4874 4.99288C13.7274 5.48687 14.3673 5.9607 14.9073 6.05143L18.0969 6.58575C20.1367 6.92853 20.6167 8.4206 19.1468 9.8925L16.6671 12.3927C16.2471 12.8161 16.0172 13.6327 16.1471 14.2175L16.8571 17.3125C17.417 19.7623 16.1271 20.71 13.9774 19.4296L10.9877 17.6452C10.4478 17.3226 9.55789 17.3226 9.00789 17.6452L6.01827 19.4296C3.8785 20.71 2.57865 19.7522 3.13859 17.3125L3.84851 14.2175C3.97849 13.6327 3.74852 12.8161 3.32856 12.3927L0.848839 9.8925C-0.611 8.4206 -0.14105 6.92853 1.89872 6.58575L5.08837 6.05143C5.61831 5.9607 6.25824 5.48687 6.49821 4.99288L8.25799 1.44418C9.21789 -0.481392 10.7777 -0.481392 11.7276 1.44418Z" fill="#FFDD00"/>
+                    </svg>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M11.7276 1.44418L13.4874 4.99288C13.7274 5.48687 14.3673 5.9607 14.9073 6.05143L18.0969 6.58575C20.1367 6.92853 20.6167 8.4206 19.1468 9.8925L16.6671 12.3927C16.2471 12.8161 16.0172 13.6327 16.1471 14.2175L16.8571 17.3125C17.417 19.7623 16.1271 20.71 13.9774 19.4296L10.9877 17.6452C10.4478 17.3226 9.55789 17.3226 9.00789 17.6452L6.01827 19.4296C3.8785 20.71 2.57865 19.7522 3.13859 17.3125L3.84851 14.2175C3.97849 13.6327 3.74852 12.8161 3.32856 12.3927L0.848839 9.8925C-0.611 8.4206 -0.14105 6.92853 1.89872 6.58575L5.08837 6.05143C5.61831 5.9607 6.25824 5.48687 6.49821 4.99288L8.25799 1.44418C9.21789 -0.481392 10.7777 -0.481392 11.7276 1.44418Z" fill="#FFDD00"/>
+                    </svg>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M11.7276 1.44418L13.4874 4.99288C13.7274 5.48687 14.3673 5.9607 14.9073 6.05143L18.0969 6.58575C20.1367 6.92853 20.6167 8.4206 19.1468 9.8925L16.6671 12.3927C16.2471 12.8161 16.0172 13.6327 16.1471 14.2175L16.8571 17.3125C17.417 19.7623 16.1271 20.71 13.9774 19.4296L10.9877 17.6452C10.4478 17.3226 9.55789 17.3226 9.00789 17.6452L6.01827 19.4296C3.8785 20.71 2.57865 19.7522 3.13859 17.3125L3.84851 14.2175C3.97849 13.6327 3.74852 12.8161 3.32856 12.3927L0.848839 9.8925C-0.611 8.4206 -0.14105 6.92853 1.89872 6.58575L5.08837 6.05143C5.61831 5.9607 6.25824 5.48687 6.49821 4.99288L8.25799 1.44418C9.21789 -0.481392 10.7777 -0.481392 11.7276 1.44418Z" fill="#FFDD00"/>
+                    </svg>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M11.7276 1.44418L13.4874 4.99288C13.7274 5.48687 14.3673 5.9607 14.9073 6.05143L18.0969 6.58575C20.1367 6.92853 20.6167 8.4206 19.1468 9.8925L16.6671 12.3927C16.2471 12.8161 16.0172 13.6327 16.1471 14.2175L16.8571 17.3125C17.417 19.7623 16.1271 20.71 13.9774 19.4296L10.9877 17.6452C10.4478 17.3226 9.55789 17.3226 9.00789 17.6452L6.01827 19.4296C3.8785 20.71 2.57865 19.7522 3.13859 17.3125L3.84851 14.2175C3.97849 13.6327 3.74852 12.8161 3.32856 12.3927L0.848839 9.8925C-0.611 8.4206 -0.14105 6.92853 1.89872 6.58575L5.08837 6.05143C5.61831 5.9607 6.25824 5.48687 6.49821 4.99288L8.25799 1.44418C9.21789 -0.481392 10.7777 -0.481392 11.7276 1.44418Z" fill="#FFDD00"/>
+                    </svg>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M11.7276 1.44418L13.4874 4.99288C13.7274 5.48687 14.3673 5.9607 14.9073 6.05143L18.0969 6.58575C20.1367 6.92853 20.6167 8.4206 19.1468 9.8925L16.6671 12.3927C16.2471 12.8161 16.0172 13.6327 16.1471 14.2175L16.8571 17.3125C17.417 19.7623 16.1271 20.71 13.9774 19.4296L10.9877 17.6452C10.4478 17.3226 9.55789 17.3226 9.00789 17.6452L6.01827 19.4296C3.8785 20.71 2.57865 19.7522 3.13859 17.3125L3.84851 14.2175C3.97849 13.6327 3.74852 12.8161 3.32856 12.3927L0.848839 9.8925C-0.611 8.4206 -0.14105 6.92853 1.89872 6.58575L5.08837 6.05143C5.61831 5.9607 6.25824 5.48687 6.49821 4.99288L8.25799 1.44418C9.21789 -0.481392 10.7777 -0.481392 11.7276 1.44418Z" fill="#FFDD00"/>
+                    </svg>
+                  </a>
+                </div>
+                <p class="cardsub-text">
+                  “The fitness commucommunity is amaamazing . I have seen real improvement is my strength and overall fitness.”
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 col-sm-12">
+
+            <div class="preview-card">
+              <div class="card-content">
+                <div class="client-name">Cameron Williamson</div>
+                <div class="ratings">
+                  <a class="ratings-icon" href="">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M11.7276 1.44418L13.4874 4.99288C13.7274 5.48687 14.3673 5.9607 14.9073 6.05143L18.0969 6.58575C20.1367 6.92853 20.6167 8.4206 19.1468 9.8925L16.6671 12.3927C16.2471 12.8161 16.0172 13.6327 16.1471 14.2175L16.8571 17.3125C17.417 19.7623 16.1271 20.71 13.9774 19.4296L10.9877 17.6452C10.4478 17.3226 9.55789 17.3226 9.00789 17.6452L6.01827 19.4296C3.8785 20.71 2.57865 19.7522 3.13859 17.3125L3.84851 14.2175C3.97849 13.6327 3.74852 12.8161 3.32856 12.3927L0.848839 9.8925C-0.611 8.4206 -0.14105 6.92853 1.89872 6.58575L5.08837 6.05143C5.61831 5.9607 6.25824 5.48687 6.49821 4.99288L8.25799 1.44418C9.21789 -0.481392 10.7777 -0.481392 11.7276 1.44418Z" fill="#FFDD00"/>
+                    </svg>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M11.7276 1.44418L13.4874 4.99288C13.7274 5.48687 14.3673 5.9607 14.9073 6.05143L18.0969 6.58575C20.1367 6.92853 20.6167 8.4206 19.1468 9.8925L16.6671 12.3927C16.2471 12.8161 16.0172 13.6327 16.1471 14.2175L16.8571 17.3125C17.417 19.7623 16.1271 20.71 13.9774 19.4296L10.9877 17.6452C10.4478 17.3226 9.55789 17.3226 9.00789 17.6452L6.01827 19.4296C3.8785 20.71 2.57865 19.7522 3.13859 17.3125L3.84851 14.2175C3.97849 13.6327 3.74852 12.8161 3.32856 12.3927L0.848839 9.8925C-0.611 8.4206 -0.14105 6.92853 1.89872 6.58575L5.08837 6.05143C5.61831 5.9607 6.25824 5.48687 6.49821 4.99288L8.25799 1.44418C9.21789 -0.481392 10.7777 -0.481392 11.7276 1.44418Z" fill="#FFDD00"/>
+                    </svg>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M11.7276 1.44418L13.4874 4.99288C13.7274 5.48687 14.3673 5.9607 14.9073 6.05143L18.0969 6.58575C20.1367 6.92853 20.6167 8.4206 19.1468 9.8925L16.6671 12.3927C16.2471 12.8161 16.0172 13.6327 16.1471 14.2175L16.8571 17.3125C17.417 19.7623 16.1271 20.71 13.9774 19.4296L10.9877 17.6452C10.4478 17.3226 9.55789 17.3226 9.00789 17.6452L6.01827 19.4296C3.8785 20.71 2.57865 19.7522 3.13859 17.3125L3.84851 14.2175C3.97849 13.6327 3.74852 12.8161 3.32856 12.3927L0.848839 9.8925C-0.611 8.4206 -0.14105 6.92853 1.89872 6.58575L5.08837 6.05143C5.61831 5.9607 6.25824 5.48687 6.49821 4.99288L8.25799 1.44418C9.21789 -0.481392 10.7777 -0.481392 11.7276 1.44418Z" fill="#FFDD00"/>
+                    </svg>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M11.7276 1.44418L13.4874 4.99288C13.7274 5.48687 14.3673 5.9607 14.9073 6.05143L18.0969 6.58575C20.1367 6.92853 20.6167 8.4206 19.1468 9.8925L16.6671 12.3927C16.2471 12.8161 16.0172 13.6327 16.1471 14.2175L16.8571 17.3125C17.417 19.7623 16.1271 20.71 13.9774 19.4296L10.9877 17.6452C10.4478 17.3226 9.55789 17.3226 9.00789 17.6452L6.01827 19.4296C3.8785 20.71 2.57865 19.7522 3.13859 17.3125L3.84851 14.2175C3.97849 13.6327 3.74852 12.8161 3.32856 12.3927L0.848839 9.8925C-0.611 8.4206 -0.14105 6.92853 1.89872 6.58575L5.08837 6.05143C5.61831 5.9607 6.25824 5.48687 6.49821 4.99288L8.25799 1.44418C9.21789 -0.481392 10.7777 -0.481392 11.7276 1.44418Z" fill="#FFDD00"/>
+                    </svg>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M11.7276 1.44418L13.4874 4.99288C13.7274 5.48687 14.3673 5.9607 14.9073 6.05143L18.0969 6.58575C20.1367 6.92853 20.6167 8.4206 19.1468 9.8925L16.6671 12.3927C16.2471 12.8161 16.0172 13.6327 16.1471 14.2175L16.8571 17.3125C17.417 19.7623 16.1271 20.71 13.9774 19.4296L10.9877 17.6452C10.4478 17.3226 9.55789 17.3226 9.00789 17.6452L6.01827 19.4296C3.8785 20.71 2.57865 19.7522 3.13859 17.3125L3.84851 14.2175C3.97849 13.6327 3.74852 12.8161 3.32856 12.3927L0.848839 9.8925C-0.611 8.4206 -0.14105 6.92853 1.89872 6.58575L5.08837 6.05143C5.61831 5.9607 6.25824 5.48687 6.49821 4.99288L8.25799 1.44418C9.21789 -0.481392 10.7777 -0.481392 11.7276 1.44418Z" fill="#FFDD00"/>
+                    </svg>
+                  </a>
+                </div>
+                <p class="cardsub-text">
+                  “The fitness commucommunity is amaamazing . I have seen real improvement is my strength and overall fitness.”
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </Section>
+    <!--Preview Section ends here-->
+    <!--Common Question Section-->
+    <section class="commonques-sec">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-6">
+            <div class="leftfaq-sec">
+              <div class="mainfaq-image">
+                <img src="./image/Subtract (1).png" alt=""/>
+                  <div class="subfaq-image">
+                    <img src="./image/faq2.png" alt=""/>
+                  </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="faq-sec">
+              <div class="faq-desc mb-5">
+                <p class="rajdhani-txt">FAQS</p>
+                <span>Frequently Asked Questions</span>
+                <h2 class="title2">
+                  ANSWER TO YOUR <span>MOST COMMON </span>QUESTIONS
+                </h2>
+              </div>
+              <div class="accordion" id="accordionExample">
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+        WHAT TYPES OF FITNESS CLASSES DO YOU OFFER?
+      </button>
+                  </h2>
+                  <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        We offer a wide varirty of fitness classes including HIIT, Yoga, Spin,
+        Strength training, cardio, and more.
+      </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+        DO I NEED TO BE A MEMBER TO ATTEND A CLASS ?
+      </button>
+    </h2>
+    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>This is the second item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+      </div>
+    </div>
+                </div>
+                <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+        WHAT IS YOUR CANCECANCELATION FOR CLASSES ?
+      </button>
+    </h2>
+    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>This is the third item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+      </div>
+    </div>
+                </div>
+                <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+        WHAT SHOUD I BRING TO MY FIRST WORKOUT ?
+      </button>
+    </h2>
+    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>This is the third item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+      </div>
+    </div>
+                </div>
+                <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+        DO YOU HAVE ANY SPECIAL OFFERS FOR NEW MEMER ?
+      </button>
+    </h2>
+    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>This is the third item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+      </div>
+    </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Common Question Section ends here-->
+    <!--Membership Section-->
+    <section class="membership-sec">
+      <div class="container">
+        
+          
+            
+         
+          
+            <div class="membership-content">
+              <h2 class="title2">GET 30% OFF IN
+              STAYFIT
+              </h2>
+             <div class="offers-sec">
+              <a class="offers d-flex justify-content-center align-items-center text-white mb-4" href="">
+            <svg width="19" height="17" viewBox="0 0 19 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10.1465 0.304688C10.3921 -0.0285463 10.8609 -0.0998364 11.1943 0.145508L10.75 0.749023L11.1953 0.145508L11.1963 0.146484C11.1973 0.147226 11.1993 0.148077 11.2012 0.149414C11.205 0.152236 11.2106 0.156762 11.2178 0.162109C11.2325 0.172992 11.2543 0.189181 11.2822 0.209961C11.3383 0.251773 11.4206 0.313189 11.5244 0.391602C11.7321 0.54846 12.0279 0.774803 12.3828 1.05176C13.0922 1.60534 14.0416 2.36612 14.9922 3.19141C15.9389 4.0134 16.9053 4.91491 17.6406 5.74707C18.0073 6.16205 18.3328 6.57774 18.5703 6.97168C18.7955 7.34521 18.9999 7.79322 19 8.24902C19 8.70483 18.7955 9.15281 18.5703 9.52637C18.3328 9.92031 18.0073 10.336 17.6406 10.751C16.9053 11.5831 15.9389 12.4846 14.9922 13.3066C14.0417 14.1319 13.0922 14.8927 12.3828 15.4463C12.0279 15.7232 11.7321 15.9496 11.5244 16.1064C11.4206 16.1848 11.3384 16.2463 11.2822 16.2881C11.2544 16.3088 11.2325 16.325 11.2178 16.3359C11.2106 16.3413 11.205 16.3458 11.2012 16.3486C11.1994 16.35 11.1974 16.3508 11.1963 16.3516L11.1953 16.3525H11.1943C10.8608 16.5981 10.3921 16.5268 10.1465 16.1934C9.90114 15.8599 9.97225 15.3911 10.3057 15.1455L10.3096 15.1416C10.3129 15.1392 10.3186 15.1358 10.3252 15.1309C10.3388 15.1208 10.3591 15.1049 10.3857 15.085C10.4395 15.0449 10.5191 14.9855 10.6201 14.9092C10.8225 14.7563 11.113 14.5352 11.4609 14.2637C12.1577 13.7199 13.0837 12.9761 14.0078 12.1738C14.9358 11.3681 15.8448 10.517 16.5156 9.75781C16.7594 9.48186 16.9634 9.22718 17.123 8.99902H0.75C0.335786 8.99902 0 8.66324 0 8.24902C0.000197597 7.83498 0.335908 7.49902 0.75 7.49902H17.1221C16.9625 7.27106 16.7592 7.01589 16.5156 6.74023C15.8448 5.98103 14.9358 5.12996 14.0078 4.32422C13.0837 3.52191 12.1576 2.77807 11.4609 2.23438C11.113 1.96284 10.8225 1.74171 10.6201 1.58887C10.519 1.51251 10.4394 1.4531 10.3857 1.41309C10.359 1.39317 10.3388 1.37724 10.3252 1.36719C10.3185 1.36227 10.3128 1.35887 10.3096 1.35645L10.3057 1.35254C9.97232 1.1069 9.90097 0.63815 10.1465 0.304688Z" fill="#D7FB00"/>
+            </svg>Unlimited Access to All Gym Facilities
+              </a>
+              <a class="offers d-flex justify-content-center align-items-center text-white mb-4" href="">
+            <svg width="19" height="17" viewBox="0 0 19 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10.1465 0.304688C10.3921 -0.0285463 10.8609 -0.0998364 11.1943 0.145508L10.75 0.749023L11.1953 0.145508L11.1963 0.146484C11.1973 0.147226 11.1993 0.148077 11.2012 0.149414C11.205 0.152236 11.2106 0.156762 11.2178 0.162109C11.2325 0.172992 11.2543 0.189181 11.2822 0.209961C11.3383 0.251773 11.4206 0.313189 11.5244 0.391602C11.7321 0.54846 12.0279 0.774803 12.3828 1.05176C13.0922 1.60534 14.0416 2.36612 14.9922 3.19141C15.9389 4.0134 16.9053 4.91491 17.6406 5.74707C18.0073 6.16205 18.3328 6.57774 18.5703 6.97168C18.7955 7.34521 18.9999 7.79322 19 8.24902C19 8.70483 18.7955 9.15281 18.5703 9.52637C18.3328 9.92031 18.0073 10.336 17.6406 10.751C16.9053 11.5831 15.9389 12.4846 14.9922 13.3066C14.0417 14.1319 13.0922 14.8927 12.3828 15.4463C12.0279 15.7232 11.7321 15.9496 11.5244 16.1064C11.4206 16.1848 11.3384 16.2463 11.2822 16.2881C11.2544 16.3088 11.2325 16.325 11.2178 16.3359C11.2106 16.3413 11.205 16.3458 11.2012 16.3486C11.1994 16.35 11.1974 16.3508 11.1963 16.3516L11.1953 16.3525H11.1943C10.8608 16.5981 10.3921 16.5268 10.1465 16.1934C9.90114 15.8599 9.97225 15.3911 10.3057 15.1455L10.3096 15.1416C10.3129 15.1392 10.3186 15.1358 10.3252 15.1309C10.3388 15.1208 10.3591 15.1049 10.3857 15.085C10.4395 15.0449 10.5191 14.9855 10.6201 14.9092C10.8225 14.7563 11.113 14.5352 11.4609 14.2637C12.1577 13.7199 13.0837 12.9761 14.0078 12.1738C14.9358 11.3681 15.8448 10.517 16.5156 9.75781C16.7594 9.48186 16.9634 9.22718 17.123 8.99902H0.75C0.335786 8.99902 0 8.66324 0 8.24902C0.000197597 7.83498 0.335908 7.49902 0.75 7.49902H17.1221C16.9625 7.27106 16.7592 7.01589 16.5156 6.74023C15.8448 5.98103 14.9358 5.12996 14.0078 4.32422C13.0837 3.52191 12.1576 2.77807 11.4609 2.23438C11.113 1.96284 10.8225 1.74171 10.6201 1.58887C10.519 1.51251 10.4394 1.4531 10.3857 1.41309C10.359 1.39317 10.3388 1.37724 10.3252 1.36719C10.3185 1.36227 10.3128 1.35887 10.3096 1.35645L10.3057 1.35254C9.97232 1.1069 9.90097 0.63815 10.1465 0.304688Z" fill="#D7FB00"/>
+            </svg>Book a Personal Training Session
+              </a>
+              <a class="offers d-flex justify-content-center align-items-center text-white mb-4" href="">
+            <svg width="19" height="17" viewBox="0 0 19 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10.1465 0.304688C10.3921 -0.0285463 10.8609 -0.0998364 11.1943 0.145508L10.75 0.749023L11.1953 0.145508L11.1963 0.146484C11.1973 0.147226 11.1993 0.148077 11.2012 0.149414C11.205 0.152236 11.2106 0.156762 11.2178 0.162109C11.2325 0.172992 11.2543 0.189181 11.2822 0.209961C11.3383 0.251773 11.4206 0.313189 11.5244 0.391602C11.7321 0.54846 12.0279 0.774803 12.3828 1.05176C13.0922 1.60534 14.0416 2.36612 14.9922 3.19141C15.9389 4.0134 16.9053 4.91491 17.6406 5.74707C18.0073 6.16205 18.3328 6.57774 18.5703 6.97168C18.7955 7.34521 18.9999 7.79322 19 8.24902C19 8.70483 18.7955 9.15281 18.5703 9.52637C18.3328 9.92031 18.0073 10.336 17.6406 10.751C16.9053 11.5831 15.9389 12.4846 14.9922 13.3066C14.0417 14.1319 13.0922 14.8927 12.3828 15.4463C12.0279 15.7232 11.7321 15.9496 11.5244 16.1064C11.4206 16.1848 11.3384 16.2463 11.2822 16.2881C11.2544 16.3088 11.2325 16.325 11.2178 16.3359C11.2106 16.3413 11.205 16.3458 11.2012 16.3486C11.1994 16.35 11.1974 16.3508 11.1963 16.3516L11.1953 16.3525H11.1943C10.8608 16.5981 10.3921 16.5268 10.1465 16.1934C9.90114 15.8599 9.97225 15.3911 10.3057 15.1455L10.3096 15.1416C10.3129 15.1392 10.3186 15.1358 10.3252 15.1309C10.3388 15.1208 10.3591 15.1049 10.3857 15.085C10.4395 15.0449 10.5191 14.9855 10.6201 14.9092C10.8225 14.7563 11.113 14.5352 11.4609 14.2637C12.1577 13.7199 13.0837 12.9761 14.0078 12.1738C14.9358 11.3681 15.8448 10.517 16.5156 9.75781C16.7594 9.48186 16.9634 9.22718 17.123 8.99902H0.75C0.335786 8.99902 0 8.66324 0 8.24902C0.000197597 7.83498 0.335908 7.49902 0.75 7.49902H17.1221C16.9625 7.27106 16.7592 7.01589 16.5156 6.74023C15.8448 5.98103 14.9358 5.12996 14.0078 4.32422C13.0837 3.52191 12.1576 2.77807 11.4609 2.23438C11.113 1.96284 10.8225 1.74171 10.6201 1.58887C10.519 1.51251 10.4394 1.4531 10.3857 1.41309C10.359 1.39317 10.3388 1.37724 10.3252 1.36719C10.3185 1.36227 10.3128 1.35887 10.3096 1.35645L10.3057 1.35254C9.97232 1.1069 9.90097 0.63815 10.1465 0.304688Z" fill="#D7FB00"/>
+            </svg>Experience the Best in Fitness
+              </a>
+              </div>
+              <div class="membership-btn">
+                <a class="primary-btn" href="">Get Membership</a>
+              </div>
+          </div>
+        
+      </div>
+    </section>
+    <!--Membership Section ends here-->
+    <!--Swiper Slide-->
+    <div class="contineous-slider">
+        <div class="container-fluid">
+          
+          <div class="swiper partner-swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="parnter-img d-flex justify-content-center align-items-center">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z" fill="black" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+                  </svg>
+                  <div class="live text-black">Live Classes</div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="parnter-img d-flex justify-content-center align-items-center">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z" fill="black" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+                  </svg>
+                  <div class="live text-black">Live Classes</div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="parnter-img d-flex justify-content-center align-items-center">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z" fill="black" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+                  </svg>
+                  <div class="live text-black">Live Classes</div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="parnter-img d-flex justify-content-center align-items-center">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z" fill="black" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+                  </svg>
+                  <div class="live text-black">Live Classes</div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="parnter-img d-flex justify-content-center align-items-center">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z" fill="black" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+                  </svg>
+                  <div class="live text-black">Live Classes</div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="parnter-img d-flex justify-content-center align-items-center">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z" fill="black" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+                  </svg>
+                  <div class="live text-black">Live Classes</div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="parnter-img d-flex justify-content-center align-items-center">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z" fill="black" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+                  </svg>
+                  <div class="live text-black">Live Classes</div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="parnter-img d-flex justify-content-center align-items-center">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z" fill="black" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+                  </svg>
+                  <div class="live text-black">Live Classes</div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="parnter-img d-flex justify-content-center align-items-center">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z" fill="black" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+                  </svg>
+                  <div class="live text-black">Live Classes</div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="parnter-img d-flex justify-content-center align-items-center">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z" fill="black" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+                  </svg>
+                  <div class="live text-black">Live Classes</div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="parnter-img d-flex justify-content-center align-items-center">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z" fill="black" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+                  </svg>
+                  <div class="live text-black">Live Classes</div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="parnter-img d-flex justify-content-center align-items-center">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z" fill="black" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+                  </svg>
+                  <div class="live text-black">Live Classes</div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="parnter-img d-flex justify-content-center align-items-center">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z" fill="black" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+                  </svg>
+                  <div class="live text-black">Live Classes</div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="parnter-img d-flex justify-content-center align-items-center">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z" fill="black" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+                  </svg>
+                  <div class="live text-black">Live Classes</div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="parnter-img d-flex justify-content-center align-items-center">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z" fill="black" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+                  </svg>
+                  <div class="live text-black">Live Classes</div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="parnter-img d-flex justify-content-center align-items-center">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z" fill="black" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+                  </svg>
+                  <div class="live text-black">Live Classes</div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="parnter-img d-flex justify-content-center align-items-center">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z" fill="black" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+                  </svg>
+                  <div class="live text-black">Live Classes</div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="parnter-img d-flex justify-content-center align-items-center">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z" fill="black" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+                  </svg>
+                  <div class="live text-black">Live Classes</div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="parnter-img d-flex justify-content-center align-items-center">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M3 12C7.5 12 12 7.5 12 3C12 7.5 16.5 12 21 12C16.5 12 12 16.5 12 21C12 16.5 7.5 12 3 12Z" fill="black" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+                  </svg>
+                  <div class="live text-black">Live Classes</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+    </div>
+    <!--Swiper Slide ends here-->
+    <!--Footer Section-->
+    <footer class="footer py-5">
+  <div class="container">
+    <div class="row gy-4">
+
+      
+      <div class="col-lg-4 col-md-6">
+        <div class="footer-navigation">
+          <div class="footer-brand mb-4">
+            <img src="./image/navlogo.png" alt="Stayfit Logo" />
+          </div>
+
+          <p class="footer-desc text-white mb-4">
+            Push harder, go further. Your fitness journey starts today!
+          </p>
+
+          <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email" />
+            <button type="submit" class="arrow">
+              
+              ➜
+            </button>
+          </form>
+        </div>
+      </div>
+
+      
+      <div class="col-lg-2 col-md-6">
+        <div class="contact-navigation">
+          <h6 class="footer-heading text-white mb-3">Contact Us</h6>
+
+          <ul class="nav flex-column gap-3">
+            <li>
+              <a href="#" class="contact-link">
+               +91 123 456 789
+              </a>
+            </li>
+            <li>
+              <a href="#" class="contact-link">
+                 stayfit@gmail.com
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      
+      <div class="col-lg-3 col-md-6">
+        <div class="timing-navigation">
+          <h6 class="footer-heading text-white mb-3">Our Gym Timing</h6>
+          <p class="text-white mb-2">Mon – Fri : 08:00 AM – 10:00 PM</p>
+          <p class="text-white">Sat – Sun : 08:00 AM – 09:00 PM</p>
+        </div>
+      </div>
+
+      
+      <div class="col-lg-3 col-md-6">
+        <div class="location-navigation">
+          <h6 class="footer-heading text-white mb-3">Our Location</h6>
+
+          <p class="location text-white mb-3">
+           123 STAYFIT STREET, TOKYO, JAPAN
+          </p>
+
+          <h6 class="footer-heading text-white mb-3">Follow Us</h6>
+
+          <div class="social-links d-flex gap-3">
+            <a href="#" class="social-icon"></a>
+            <a href="#" class="social-icon"></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+    </footer>
+    <!--Bootstrap JS-->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+      <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+    <!--Swiper JS CDN-->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="./JS/script.js"></script>
+  </body>
+</html>
