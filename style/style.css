@@ -13,7 +13,7 @@
 }
 body{
     background:var(--body-color);
-    /*cursor:none;*/
+    cursor:none;
 }
 html,body {
       position: relative;
@@ -32,8 +32,26 @@ ul{
     
 }
 /* From Uiverse.io by jack0237 */ 
+.loading-wrapper{
+    position:fixed;
+    top:0;
+    left:0;
+    height:100vh;
+    width:100vw;
+    background:#000;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:22;
+    transition: opacity 0.5s ease, visibility 0.5s ease
+}
+.loading-wrapper.hide {
+  opacity: 0;
+  visibility: hidden;
+}
 .loader {
   display: flex;
+   
 }
 
 .loader .dot {
@@ -121,7 +139,7 @@ ul{
 }
 /*about Section*/
 .about-sec{
-    padding:120px 0;
+    padding:60px 0;
 
 }
 .image-sec > img{
@@ -285,7 +303,7 @@ span{
 }
 /*Membership Section*/
 .membership-sec{
-    padding:120px 0;
+    padding:60px 0;
     background: url("../image/memership.png");
     background-position: center;
     background-size: cover;
@@ -716,3 +734,8 @@ span{
         mix-blend-mode: difference;
         z-index: 11;
       }
+    @media screen and (max-width:768px){
+        .cursor ,.cursor-border{
+            display:none;
+        }
+    }

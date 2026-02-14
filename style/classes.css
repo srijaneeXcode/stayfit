@@ -1,5 +1,5 @@
 .classes-sec{
-    padding:100px 0;
+    padding:60px 0;
 }
 .fitness-txt{
     max-width:750px;
@@ -37,6 +37,7 @@
     font-size:30px;
     font-weight:bold;
     background-color:#171E2E ;
+    border:1px solid grey;
 }
 
 /* Remove bootstrap default shadow */
@@ -48,4 +49,9 @@
 .accordion-button:not(.collapsed) {
     background-color: #D7FB00;
     color: #000;
+}
+@media screen and (max-width:576px){
+    .accordion-button{
+        font-size:18px;
+    }
 }

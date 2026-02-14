@@ -107,3 +107,16 @@ const cursor = document.querySelector(".cursor");
       }
 
       cursorMove();
+//Loading Screen on/off
+//const loadingWrapper = document.querySelector('.loading-wrapper');
+
+//setTimeout(()=>{
+  //loadingWrapper.style.opacity = 0;
+  //loadingWrapper.style.zIndex = -2222;
+//},3000);
+
+window.addEventListener("load", function () {
+    setTimeout(function () {
+      document.querySelector(".loading-wrapper").classList.add("hide");
+    }, 3000); // 3 seconds
+  });

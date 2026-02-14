@@ -148,10 +148,7 @@
     .banner-subtitle{
         font-size:15px;
     }
-    .circle {
-        top: 152px;
-        
-    }
+    
     }
 
 @media screen and (max-width:375px){
@@ -163,3 +160,47 @@
     }
     
 }
+@media (max-width: 768px) {
+    .circle {
+        transform: scale(0.8);
+    }
+
+    .text p {
+        font-size: 16px;
+        letter-spacing: 2px;
+    }
+}
+
+/* ✅ Mobile (480px and below) */
+@media (max-width: 480px) {
+    .circle {
+        transform: scale(0.65);
+        top: 2px;
+        right: -4px;
+    }
+
+    .text p {
+        font-size: 14px;
+        letter-spacing: 1.5px;
+    }
+}
+
+/* ✅ Small Mobile (320px and below) */
+@media (max-width: 320px) {
+    .circle {
+        transform: scale(0.55);
+        top: -13px;
+        right: -21px;
+    }
+
+    .text p {
+        font-size: 12px;
+        letter-spacing: 1px;
+    }
+}
+
+
+
+
+
+

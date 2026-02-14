@@ -25,6 +25,8 @@
     />
   </head>
   <body>
+    <div class="cursor-border"></div>
+    <div class="cursor"></div>
     <!--Header Section-->
     <header>
       <nav class="navbar navbar-expand-xxl">
@@ -56,7 +58,9 @@
             </div>
             <ul class="navbar nav-underline me-auto mb-2 mb-lg-0">
               <li class="nav-item">
-                <a class="nav-link" aria-current="page" href="./index.html">Home</a>
+                <a class="nav-link" aria-current="page" href="./index.html"
+                  >Home</a
+                >
               </li>
               <li class="nav-item">
                 <a class="nav-link" href="./about.html">About Us</a>
@@ -64,61 +68,30 @@
               <li class="nav-item">
                 <a class="nav-link" href="./service.html">Services</a>
               </li>
-              <li class="nav-item dropdown">
-                <a
-                  class="nav-link dropdown-toggle"
-                  href="./classes.html"
-                  
-                >
+              <li class="nav-item">
+                <a class="nav-link" href="./classes.html">
                   Classes
                 </a>
-                <ul class="dropdown-menu">
-                  <li><a class="dropdown-item" href="#">Action</a></li>
-                  <li><a class="dropdown-item" href="#">Another action</a></li>
-                  <li><hr class="dropdown-divider" /></li>
-                  <li>
-                    <a class="dropdown-item" href="#">Something else here</a>
-                  </li>
-                </ul>
+                
               </li>
-              <li class="nav-item dropdown">
+              <li class="nav-item">
                 <a
-                  class="nav-link dropdown-toggle"
+                  class="nav-link"
                   href="#"
-                  role="button"
-                  data-bs-toggle="dropdown"
-                  aria-expanded="false"
+                  
                 >
                   Trainers
                 </a>
-                <ul class="dropdown-menu">
-                  <li><a class="dropdown-item" href="#">Action</a></li>
-                  <li><a class="dropdown-item" href="#">Another action</a></li>
-                  <li><hr class="dropdown-divider" /></li>
-                  <li>
-                    <a class="dropdown-item" href="#">Something else here</a>
-                  </li>
-                </ul>
-              </li>
-              <li class="nav-item dropdown">
-                <a
-                  class="nav-link active dropdown-toggle"
-                  href="./blog.html"
-                 
-                >
-                  Blog
-                </a>
-                <ul class="dropdown-menu">
-                  <li><a class="dropdown-item" href="#">Action</a></li>
-                  <li><a class="dropdown-item" href="#">Another action</a></li>
-                  <li><hr class="dropdown-divider" /></li>
-                  <li>
-                    <a class="dropdown-item" href="#">Something else here</a>
-                  </li>
-                </ul>
+                
               </li>
               <li class="nav-item">
-                <a class="nav-link">Contact</a>
+                <a class="nav-link active" href="./blog.html">
+                  Blog
+                </a>
+                
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./contactus.html">Contact</a>
               </li>
             </ul>
             <div class="nav-icons">
@@ -721,7 +694,7 @@
             </div>
           </div>
           <div class="col-12 col-md-6 col-lg-4 mb-4">
-             <div class="blog-box">
+            <div class="blog-box">
               <div class="content-box">
                 <div class="blog-image">
                   <img src="./image/blogcard2.png" alt="" />
@@ -752,7 +725,7 @@
             </div>
           </div>
           <div class="col-12 col-md-6 col-lg-4 mb-4">
-             <div class="blog-box">
+            <div class="blog-box">
               <div class="content-box">
                 <div class="blog-image">
                   <img src="./image/blogcard3.png" alt="" />
@@ -783,7 +756,7 @@
             </div>
           </div>
           <div class="col-12 col-md-6 col-lg-4 mb-4">
-             <div class="blog-box">
+            <div class="blog-box">
               <div class="content-box">
                 <div class="blog-image">
                   <img src="./image/blogcard4.png" alt="" />
@@ -814,7 +787,7 @@
             </div>
           </div>
           <div class="col-12 col-md-6 col-lg-4 mb-4">
-             <div class="blog-box">
+            <div class="blog-box">
               <div class="content-box">
                 <div class="blog-image">
                   <img src="./image/blogcard5.png" alt="" />
@@ -845,7 +818,7 @@
             </div>
           </div>
           <div class="col-12 col-md-6 col-lg-4 mb-4">
-             <div class="blog-box">
+            <div class="blog-box">
               <div class="content-box">
                 <div class="blog-image">
                   <img src="./image/blogcard6.png" alt="" />
@@ -881,79 +854,66 @@
     <!--Blog Section ends here-->
     <!--Footer Section-->
     <footer class="footer py-5">
-  <div class="container">
-    <div class="row gy-4">
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-lg-4 col-md-6">
+            <div class="footer-navigation">
+              <div class="footer-brand mb-4">
+                <img src="./image/navlogo.png" alt="Stayfit Logo" />
+              </div>
 
-      
-      <div class="col-lg-4 col-md-6">
-        <div class="footer-navigation">
-          <div class="footer-brand mb-4">
-            <img src="./image/navlogo.png" alt="Stayfit Logo" />
+              <p class="footer-desc text-white mb-4">
+                Push harder, go further. Your fitness journey starts today!
+              </p>
+
+              <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email" />
+                <button type="submit" class="arrow">➜</button>
+              </form>
+            </div>
           </div>
 
-          <p class="footer-desc text-white mb-4">
-            Push harder, go further. Your fitness journey starts today!
-          </p>
+          <div class="col-lg-2 col-md-6">
+            <div class="contact-navigation">
+              <h6 class="footer-heading text-white mb-3">Contact Us</h6>
 
-          <form class="newsletter-form">
-            <input type="email" placeholder="Enter your email" />
-            <button type="submit" class="arrow">
-              
-              ➜
-            </button>
-          </form>
-        </div>
-      </div>
+              <ul class="nav flex-column gap-3">
+                <li>
+                  <a href="#" class="contact-link"> +91 123 456 789 </a>
+                </li>
+                <li>
+                  <a href="#" class="contact-link"> stayfit@gmail.com </a>
+                </li>
+              </ul>
+            </div>
+          </div>
 
-      
-      <div class="col-lg-2 col-md-6">
-        <div class="contact-navigation">
-          <h6 class="footer-heading text-white mb-3">Contact Us</h6>
+          <div class="col-lg-3 col-md-6">
+            <div class="timing-navigation">
+              <h6 class="footer-heading text-white mb-3">Our Gym Timing</h6>
+              <p class="text-white mb-2">Mon – Fri : 08:00 AM – 10:00 PM</p>
+              <p class="text-white">Sat – Sun : 08:00 AM – 09:00 PM</p>
+            </div>
+          </div>
 
-          <ul class="nav flex-column gap-3">
-            <li>
-              <a href="#" class="contact-link">
-               +91 123 456 789
-              </a>
-            </li>
-            <li>
-              <a href="#" class="contact-link">
-                 stayfit@gmail.com
-              </a>
-            </li>
-          </ul>
-        </div>
-      </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="location-navigation">
+              <h6 class="footer-heading text-white mb-3">Our Location</h6>
 
-      
-      <div class="col-lg-3 col-md-6">
-        <div class="timing-navigation">
-          <h6 class="footer-heading text-white mb-3">Our Gym Timing</h6>
-          <p class="text-white mb-2">Mon – Fri : 08:00 AM – 10:00 PM</p>
-          <p class="text-white">Sat – Sun : 08:00 AM – 09:00 PM</p>
-        </div>
-      </div>
+              <p class="location text-white mb-3">
+                123 STAYFIT STREET, TOKYO, JAPAN
+              </p>
 
-      
-      <div class="col-lg-3 col-md-6">
-        <div class="location-navigation">
-          <h6 class="footer-heading text-white mb-3">Our Location</h6>
+              <h6 class="footer-heading text-white mb-3">Follow Us</h6>
 
-          <p class="location text-white mb-3">
-           123 STAYFIT STREET, TOKYO, JAPAN
-          </p>
-
-          <h6 class="footer-heading text-white mb-3">Follow Us</h6>
-
-          <div class="social-links d-flex gap-3">
-            <a href="#" class="social-icon"></a>
-            <a href="#" class="social-icon"></a>
+              <div class="social-links d-flex gap-3">
+                <a href="#" class="social-icon"></a>
+                <a href="#" class="social-icon"></a>
+              </div>
+            </div>
           </div>
         </div>
       </div>
-
-    </div>
-  </div>
     </footer>
     <!--Footer Section ends here-->
     <!--Bootstrap JS-->

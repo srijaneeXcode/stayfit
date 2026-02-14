@@ -106,6 +106,8 @@
     }*/
     .mainfaq-image{
         margin: 0 auto;
+        max-width:500px;
+
     }
 }
 @media screen and (max-width:576px){
@@ -115,6 +117,9 @@
         top: 443px;
         left: 7px;
     }*/
+    .subfaq-image{
+        display:none;
+    }
 }
 @media screen and (max-width:425px){
        /* .subfaq-image {
