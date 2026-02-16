@@ -1,0 +1,163 @@
+header{
+    position:absolute;
+    top:0;
+    left:0;
+    right:0;
+}
+.banner-sec{
+    background:url("../image/aboutbanner.png");
+    background-position: center;
+    background-size:cover;
+    background-repeat:no-repeat;
+    display:flex;
+    align-items:center;
+}
+.tariner-heading{
+    margin: 0 auto;
+}
+.tariner-heading > .title2{
+    text-align:center;
+}
+.tariner-heading > .desc{
+    text-align:center;
+    color:#FFFFFF;
+    margin-bottom:60px;
+}
+.banner-content{
+    position:relative;
+    z-index:2;
+    /*padding: 120px 0;*/
+    text-align:center;
+}
+.banner-content > .title1{
+    font-size:84px;
+    font-weight:bold;
+    font-family:var(--rajdhani-txt);
+    color:var(--white-txt);
+    margin-bottom:30px;
+}
+.banner-content > .sub-txt{
+    font-size:30px;
+    font-weight:500;
+}
+.contineous-slider{
+    padding-bottom:60px;
+}
+
+/*Trainer Section*/
+
+  
+
+.trainer-container {
+  width: 100%;
+  
+  padding: 15px;
+}
+
+.trainer-card {
+  position: relative;
+  border-radius: 15px;
+  overflow: hidden;
+  cursor: pointer;
+  background: #000;
+}
+
+/* Image */
+.trainer-img {
+  
+  overflow: hidden;
+}
+
+.trainer-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s ease;
+}
+
+/* Hover Zoom Effect */
+.trainer-card:hover img {
+  transform: scale(1.05);
+}
+
+/* Content */
+.trainer-content {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  padding: 25px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  color: #fff;
+  border-radius: 20px;
+  transform: translateY(65%);
+  transition: 0.4s ease;
+}
+
+/* Hover Slide Up */
+.trainer-card:hover .trainer-content {
+  transform: translateY(0);
+}
+
+.role {
+  font-size: 21px;
+  text-align:center;
+  opacity: 0.8;
+  margin-bottom: 5px;
+}
+
+.trainer-content p {
+  font-size: 22px;
+  text-align:center;
+  margin-bottom: 15px;
+}
+.social-icons{
+    text-align:center;
+}
+.social-icons a {
+  margin-right: 15px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #facc15;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .banner-content > .title1 {
+    font-size: 64px;
+  }
+  .trainer-content {
+    padding: 20px;
+  }
+
+  .trainer-content h3 {
+    font-size: 20px;
+  }
+}
+@media (max-width: 576px) {
+    .banner-content > .title1 {
+        font-size: 44px;
+    }
+}
+
+@media (max-width: 480px) {
+  
+  .trainer-content {
+    transform: translateY(63%);
+  }
+
+  .trainer-content h3 {
+    font-size: 18px;
+  }
+}
+@media (max-width: 375px) {
+    .banner-content > .title1 {
+        font-size: 39px;
+    }
+}

@@ -137,6 +137,83 @@ ul{
 .nav-link:hover{
     color:#D7FB00;
 }
+/*Nav- icons hover effect*/
+/* =========================
+   NAV ICONS HOVER EFFECT
+========================= */
+
+.nav-icons a {
+  width: 45px;
+  height: 45px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+/* Background circle effect */
+.nav-icons a::before {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 0%;
+  background: var(--yellow-txt);   /* Change to your theme color */
+  border-radius: 50%;
+  transition: 0.3s ease;
+  z-index: -1;
+}
+
+.nav-icons a:hover::before {
+  width: 100%;
+  height: 100%;
+}
+
+.nav-icons a:hover {
+  transform: scale(1.1);
+}
+
+/* Change SVG stroke color on hover */
+.nav-icons a:hover svg path {
+  stroke: #fff;
+}
+
+/* =========================
+   JOIN BUTTON HOVER EFFECT
+========================= */
+
+.join-btn {
+  background: transparent;
+  padding: 8px 18px;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.join-btn a {
+  color: var(--white-txt);
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+/* Hover Effect */
+.join-btn:hover {
+  background: white;
+  
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.join-btn:hover .class-btn {
+  color:#D7FB00;
+}
+
+.join-btn:hover .plus-icon img {
+  filter: invert(1);
+}
+
 /*about Section*/
 .about-sec{
     padding:60px 0;

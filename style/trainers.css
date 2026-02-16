@@ -83,15 +83,7 @@
 
 
 
-@media (max-width: 480px) {
-  .col-2 {
-    flex: 0 0 100%;
-    max-width: 100%;
-  }
-  .title2{
-    font-size:40px;
-  }
-}
+
 
 @media screen and (max-width:992px){
     .col-2{
@@ -103,6 +95,22 @@
         margin: 0 auto;
         margin-bottom: 30px;
     }
+    .trainer-name {
+    background-color: #c8d400;
+    color: white;
+    font-size: 22px;
+    font-weight: 600;
+    padding:15px !important;
+    }
+}
+@media (max-width: 480px) {
+  .col-2 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+  .title2{
+    font-size:40px;
+  }
 }
 @media screen and (max-width:375px)
 {

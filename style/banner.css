@@ -117,8 +117,7 @@
         margin-bottom:25px;
     }
         .circle {
-       
-        right: 322px;
+       transform: scale(0.8);
     }
 }
 @media screen and (max-width:768px){

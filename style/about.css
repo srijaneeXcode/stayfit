@@ -50,7 +50,7 @@ header{
 }
 /*Cursor CSS*/
 .cursor {
-        position: fixed;
+        position:fixed;
         top: 0;
         left: 0;
         background: #f5ed11;
@@ -76,8 +76,4 @@ header{
         mix-blend-mode: difference;
         z-index: 11;
       }
-    @media screen and (max-width:768px){
-        .cursor ,.cursor-border{
-            display:none;
-        }
-    }
+    
